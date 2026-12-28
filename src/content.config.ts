@@ -11,14 +11,13 @@ const base = {
   draft: z.boolean().default(false),
 };
 
+// One folder per insight. The folder name is its id and its address: /insights/<id>/
 const insights = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/insights' }),
+  loader: glob({ pattern: '*/index.md', base: './src/content/insights' }),
   schema: z.object({
     ...base,
-    // An interactive piece from src/pieces, shown above the text
-    piece: z.enum(['biogenic-co2', 'e-ledger', 'bidding-zones']).optional(),
-    // Small picture in the list
-    mini: z.enum(['bars', 'ledger', 'zones']).optional(),
+    // true: the interactive part shows its own title and introduction
+    ownTitle: z.boolean().default(false),
   }),
 });
 

@@ -3,8 +3,6 @@ title: "E-ledger explainer"
 summary: "Kaplan and Ramanna’s carbon accounting as double-entry bookkeeping. Step through nine transactions, from a steel mill’s emissions to a CO₂ leak, and see every debit and credit land in its T‑account."
 date: 2026-12-22
 lang: en
-piece: e-ledger
-mini: ledger
 ---
 
 ## What the explainer adds to the standard

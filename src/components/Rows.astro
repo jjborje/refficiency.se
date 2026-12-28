@@ -6,7 +6,7 @@ const { items, base, minis = false } = Astro.props;
 <ul class:list={['rows', { plain: !minis }]}>
   {items.map((e: any) => (
     <li>
-      {minis && <Mini kind={e.data.mini} />}
+      {minis && <Mini id={e.id} />}
       <div>
         <h3 lang={e.data.lang}><a href={link(`/${base}/${e.id}/`)}>{e.data.title}</a></h3>
         <p>{e.data.summary}</p>

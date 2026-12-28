@@ -1,28 +1,27 @@
 ---
+// The interactive part of an insight, found by the insight's id. Nothing to register here.
+// - public/pieces/<id>/index.html: a page with a design of its own, shown in a frame that grows to fit
+// - src/content/insights/<id>/dashboard.html: a Claude dashboard, fed with every .json in public/data/<id>/
+import { existsSync, readdirSync } from 'node:fs';
 import '../styles/piece.css';
 import { link } from '../site';
-import co2 from '../pieces/biogenic-co2.html?raw';
-const { id } = Astro.props;
-const dir = (d: string, ids: string[]) => Object.fromEntries(ids.map((i) => [i, link(`/data/${d}/${i}.json`)]));
-const dash: Record<string, { html: string; data: Record<string, string> }> = {
-  'biogenic-co2': { html: co2, data: dir('biogenic-co2', ['yearly', 'category', 'country', 'matrix', 'method', 'facilities', 'addons', 'benchmarks', 'assumptions']) },
-};
-const d = dash[id];
-// Pages with a design of their own, shown in a frame that grows to fit
-const frames: Record<string, string> = {
-  'e-ledger': 'Interactive E-ledger explainer with T-accounts',
-  'bidding-zones': 'Daily prices and monthly maps of Sweden’s bidding zones SE1–SE4',
-};
+const dashboards = import.meta.glob<string>('../content/insights/*/dashboard.html', { query: '?raw', import: 'default', eager: true });
+const { id, title } = Astro.props;
+const dashboard = dashboards[`../content/insights/${id}/dashboard.html`];
+const data = dashboard
+  ? Object.fromEntries(readdirSync(`./public/data/${id}`).filter((f) => f.endsWith('.json')).sort().map((f) => [f.slice(0, -5), link(`/data/${id}/${f}`)]))
+  : {};
+const framed = existsSync(`./public/pieces/${id}/index.html`);
 ---
-{d && (
-  <div class="wrap piece" data-datasets={JSON.stringify(d.data)}>
+{dashboard && (
+  <div class="wrap piece" data-datasets={JSON.stringify(data)}>
     <script is:inline src={link('/js/d3.min.js')}></script>
     <script is:inline src={link('/js/dash.js')}></script>
-    <Fragment set:html={d.html} />
+    <Fragment set:html={dashboard} />
   </div>
 )}
-{frames[id] && (
-  <iframe id="piece-frame" src={link(`/pieces/${id}/index.html`)} title={frames[id]}></iframe>
+{framed && (
+  <iframe id="piece-frame" src={link(`/pieces/${id}/index.html`)} title={title}></iframe>
   <script is:inline>
     addEventListener('message', (e) => {
       const f = document.getElementById('piece-frame');

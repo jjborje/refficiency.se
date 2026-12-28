@@ -3,8 +3,6 @@ title: "Sweden’s bidding zones SE1–⁠SE4, month by month, 2026"
 summary: "Daily prices and monthly maps of Sweden’s four bidding zones from July to November 2026: production, consumption, flows, prices in euro and kronor, and Svenska kraftnät’s congestion income, which grew from SEK 2.1 billion in July to SEK 7.9 billion in November."
 date: 2026-12-28
 lang: en
-piece: bidding-zones
-mini: zones
 ---
 
 The chart shows the daily average day-ahead price in each Swedish bidding zone and Svenska kraftnät’s congestion income per day. The maps below it show each month: production, consumption, flows between the zones and to neighbouring countries, average prices and the congestion income on each border. December and the full year 2026 will be added in January 2027.
@@ -57,4 +55,4 @@ Svenska kraftnät’s congestion income, SEK million.
 
 ## Download
 
-Unrounded figures as CSV: [by month and zone](/data/bidding-zones-2026/zones.csv), [by month and border](/data/bidding-zones-2026/borders.csv) and [by day](/data/bidding-zones-2026/daily.csv). The chart and each map can be downloaded as PNG below them.
+Unrounded figures as CSV: [by month and zone](/data/sweden-bidding-zones-2026/zones.csv), [by month and border](/data/sweden-bidding-zones-2026/borders.csv) and [by day](/data/sweden-bidding-zones-2026/daily.csv). The chart and each map can be downloaded as PNG below them.
