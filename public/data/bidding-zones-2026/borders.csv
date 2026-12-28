@@ -1,4 +1,4 @@
-manad,grans,fran,till,fysiskt_fran_till_GWh,fysiskt_till_fran_GWh,fysiskt_netto_GWh,dagen_fore_netto_GWh,flaskhalsintakt_MSEK,svk_andel,svk_flaskhalsintakt_MSEK
+month,border,from,to,physical_from_to_GWh,physical_to_from_GWh,physical_net_GWh,day_ahead_net_GWh,congestion_income_MSEK,svk_share,svk_congestion_income_MSEK
 2026-07,SE1-SE2,SE1,SE2,742.8,51.5,691.3,771.4,3.62,1.0,3.62
 2026-07,SE2-SE3,SE2,SE3,2972.7,0.0,2972.7,2965.3,1185.49,1.0,1185.49
 2026-07,SE3-SE4,SE3,SE4,1236.9,17.6,1219.2,1268.7,509.70,1.0,509.70

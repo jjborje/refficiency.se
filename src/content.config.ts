@@ -16,7 +16,7 @@ const insights = defineCollection({
   schema: z.object({
     ...base,
     // An interactive piece from src/pieces, shown above the text
-    piece: z.enum(['biogenic-co2', 'e-ledger', 'elomraden']).optional(),
+    piece: z.enum(['biogenic-co2', 'e-ledger', 'bidding-zones']).optional(),
     // Small picture in the list
     mini: z.enum(['bars', 'ledger', 'zones']).optional(),
   }),

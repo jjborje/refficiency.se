@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 const { kind } = Astro.props;
 const load = (p: string) => JSON.parse(readFileSync(`./public/data/${p}.json`, 'utf8'));
 const years = kind === 'bars' ? load('biogenic-co2/yearly').map((r: any) => r.total_Mt) : [];
-const zones = kind === 'zones' ? load('elomraden-2026/priser').map((r: any) => r.price) : [];
+const zones = kind === 'zones' ? load('bidding-zones-2026/prices').map((r: any) => r.price) : [];
 const zmax = Math.max(1, ...zones);
 ---
 {kind && (
