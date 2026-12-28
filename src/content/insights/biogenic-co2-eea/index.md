@@ -8,4 +8,9 @@ ownTitle: true
 
 ## Data and code
 
-Source: [European Environment Agency, Industrial Reporting database v16](https://doi.org/10.2909/657ac3cb-affa-4295-a4a9-27b4f539adab), February 2026. The estimate is calculated by [estimate.py](/data/biogenic-co2-eea/estimate.py).
+Source: [European Environment Agency, Industrial Reporting database v16](https://doi.org/10.2909/657ac3cb-affa-4295-a4a9-27b4f539adab), February 2026.
+
+All the code is public, in Python with pandas, and is [on GitHub](https://github.com/jjborje/refficiency.se/tree/main/public/data/biogenic-co2-eea) together with the results:
+
+1. [estimate.py](/data/biogenic-co2-eea/estimate.py) calculates the estimate from three tables in the database: `F1_4_Air_Releases_Facilities`, `F5_2_LCP_Energy_Emissions` and `F7_1_IED_WI_coWI`.
+2. [export.py](/data/biogenic-co2-eea/export.py) assigns it to sectors and writes the files behind the charts and the downloads.
