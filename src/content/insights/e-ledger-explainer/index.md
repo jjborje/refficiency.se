@@ -11,7 +11,7 @@ The E-ledger explainer is based on the E-liability proto-standard (v2.2.1, Augus
 
 ### Additions and interpretations in the Standard version
 
-These follow the standard's logic but are not written out in it.
+These follow the standards' logic, but the two proto-standards do not write them out in full.
 
 #### GCE emissions column
 
@@ -19,7 +19,9 @@ The E-asset standard names only two subaccounts of geological carbon equity (GCE
 
 #### Netted amounts stay with the netting entity
 
-When Steel Co. sells its products, only the net E-liability (100 − 40 = 60 t) is transferred to Country X. That follows the E-asset standard, which speaks of “(net) emissions transferred out” (page 15). The gross 40 t and the matching contra account stay on Steel Co.'s books. The standards do not spell out that part. We chose it so that a later reversal has a netting entry to undo. It also fits the E-asset standard's rule that the netting entity, not its customers, is accountable for a reversal (page 13).
+When Steel Co. sells its products, only the net E-liability (100 − 40 = 60 t) is transferred to Country X. The gross 40 t and the matching contra account stay on Steel Co.'s books. The proto-standards do not spell this out, but Kaplan and Ramanna do (2026, page 8): the net amount is assigned to products and passed on to customers, while the contra accounts preserve the gross amounts so that a netting can be reversed.
+
+A netted E-asset stays tied to that netting. It cannot be traded or used again (E-asset standard, pages 12 and 20), so the same removal is never counted twice.
 
 #### The leaked tonnes pass down the value chain (step 9)
 
@@ -78,7 +80,8 @@ Net E-assets 10 = net E-liabilities 100 + GCE (−90)
 
 ## Sources and code
 
-- Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5376839), 2025, Table 1, and their 2026 paper.
+- Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5376839), working paper, August 2025, Table 1.
+- Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://doi.org/10.1287/mnsc.2025.03520), Management Science, published online 18 August 2026. The peer-reviewed version, with new example figures in Table 1.
 - [E-liability proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5427956), version 2.2.1, 20 August 2025.
 - [E-asset proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6925499), version 1.2.5, 12 June 2026. Journal entries on pages 26–28.
 - Code, MIT licence: [jjborje/eledger-explainer](https://github.com/jjborje/eledger-explainer).
