@@ -1,0 +1,12 @@
+[
+{"row_id":"2022-Pulp, paper & wood","year":2022,"sector":"Pulp, paper & wood","bio_Mt":67.2521,"facility_Mt":65.5767,"plants_not_linked_Mt":1.6754,"incinerators_indicative_Mt":0,"carried_forward_Mt":0.4568,"share_pct":38.0753},
+{"row_id":"2022-Power & heat","year":2022,"sector":"Power & heat","bio_Mt":49.1609,"facility_Mt":43.0354,"plants_not_linked_Mt":6.1255,"incinerators_indicative_Mt":0,"carried_forward_Mt":0.0,"share_pct":27.8329},
+{"row_id":"2022-Waste incineration","year":2022,"sector":"Waste incineration","bio_Mt":44.3669,"facility_Mt":32.3821,"plants_not_linked_Mt":0,"incinerators_indicative_Mt":11.9848,"carried_forward_Mt":0.4791,"share_pct":25.1187},
+{"row_id":"2022-Cement & lime","year":2022,"sector":"Cement & lime","bio_Mt":8.6611,"facility_Mt":8.6611,"plants_not_linked_Mt":0.0,"incinerators_indicative_Mt":0,"carried_forward_Mt":0.108,"share_pct":4.9036},
+{"row_id":"2022-Other","year":2022,"sector":"Other","bio_Mt":7.1879,"facility_Mt":7.1879,"plants_not_linked_Mt":0.0,"incinerators_indicative_Mt":0,"carried_forward_Mt":0.37,"share_pct":4.0695},
+{"row_id":"2024-Pulp, paper & wood","year":2024,"sector":"Pulp, paper & wood","bio_Mt":64.7281,"facility_Mt":63.0724,"plants_not_linked_Mt":1.6557,"incinerators_indicative_Mt":0,"carried_forward_Mt":2.7321,"share_pct":38.5195},
+{"row_id":"2024-Power & heat","year":2024,"sector":"Power & heat","bio_Mt":46.326,"facility_Mt":40.0461,"plants_not_linked_Mt":6.2799,"incinerators_indicative_Mt":0,"carried_forward_Mt":3.4583,"share_pct":27.5685},
+{"row_id":"2024-Waste incineration","year":2024,"sector":"Waste incineration","bio_Mt":43.8828,"facility_Mt":31.7867,"plants_not_linked_Mt":0,"incinerators_indicative_Mt":12.0961,"carried_forward_Mt":1.2993,"share_pct":26.1145},
+{"row_id":"2024-Cement & lime","year":2024,"sector":"Cement & lime","bio_Mt":7.7469,"facility_Mt":7.7469,"plants_not_linked_Mt":0.0,"incinerators_indicative_Mt":0,"carried_forward_Mt":0.7047,"share_pct":4.6102},
+{"row_id":"2024-Other","year":2024,"sector":"Other","bio_Mt":5.3559,"facility_Mt":5.3559,"plants_not_linked_Mt":0.0,"incinerators_indicative_Mt":0,"carried_forward_Mt":0.649,"share_pct":3.1873}
+]

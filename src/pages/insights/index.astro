@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import Rows from '../../components/Rows.astro';
+import { allInsights } from '../../list';
+import { site } from '../../site';
+---
+<Base title={site.insightsHeading} description="Models, dashboards and analyses, with data and method.">
+  <div class="wrap">
+    <div class="head"><h1>{site.insightsHeading}</h1><p>Models, dashboards and analyses. Each one states its data, its method and what it can’t tell you.</p></div>
+    <Rows items={await allInsights()} base="insights" minis />
+  </div>
+</Base>

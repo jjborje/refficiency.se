@@ -1,0 +1,15 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { allPosts } from '../../list';
+import { fmtDate } from '../../site';
+export const getStaticPaths = async () => (await allPosts()).map((e) => ({ params: { slug: e.id }, props: { e } }));
+const { e } = Astro.props;
+const { Content } = await render(e);
+---
+<Base title={e.data.title} description={e.data.summary} lang={e.data.lang} type="article">
+  <article class="wrap">
+    <div class="head"><h1>{e.data.title}</h1><p class="when"><time datetime={e.data.date.toISOString().slice(0, 10)}>{fmtDate(e.data.date, e.data.lang)}</time></p></div>
+    <div class="prose"><Content /></div>
+  </article>
+</Base>

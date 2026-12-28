@@ -1,0 +1,653 @@
+﻿row_id,year,country,kind,name,city,sector,biogenic_kt,basis
+2022-1,2022,Germany,Biomass combustion plant (LCP),Heizkraftwerk,Rosenthal am Rennsteig,"Pulp, paper & wood",773.74,7034 TJ biomass x 110 t/TJ
+2022-2,2022,Italy,Waste incinerator (indicative),A2A Ambiente S.p.A. (BS),Brescia,Waste incineration,473.2,130.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-3,2022,Italy,Biomass combustion plant (LCP),Biomasse Italia S.p.A. a socio unico,STRONGOLI,Power & heat,465.443,4231 TJ biomass x 110 t/TJ
+2022-4,2022,Italy,Biomass combustion plant (LCP),Mercure S.R.L.,LAINO BORGO,Power & heat,448.3579,4076 TJ biomass x 110 t/TJ
+2022-5,2022,Spain,Biomass combustion plant (LCP),PLANTA DE GENERACIÓN ELÉCTRICA CON BIOMASA DE 20MWE,MERIDA,Power & heat,383.8682,3490 TJ biomass x 110 t/TJ
+2022-6,2022,France,Biomass combustion plant (LCP),GASCOGNE PAPIER (INST A),MIMIZAN,"Pulp, paper & wood",360.0549,3273 TJ biomass x 110 t/TJ
+2022-7,2022,France,Biomass combustion plant (LCP),ALBIOMA GALION (INST A),TRINITE,Power & heat,331.6709,3015 TJ biomass x 110 t/TJ
+2022-8,2022,Germany,Biomass combustion plant (LCP),BTB HHKW Neukölln Holzkessel DE 1-2 mit einer Dampfturbine (Gesamt FWL= 106MW),Neukölln,Power & heat,289.41,2631 TJ biomass x 110 t/TJ
+2022-9,2022,Lithuania,Biomass combustion plant (LCP),Šauliai southern boiler,Šiauliai,Power & heat,280.28,2548 TJ biomass x 110 t/TJ
+2022-10,2022,Italy,Biomass combustion plant (LCP),Sorgenia Bioenergie S.p.A.,ARGENTA,Power & heat,272.3276,2476 TJ biomass x 110 t/TJ
+2022-11,2022,Germany,Biomass combustion plant (LCP),Heizkraftwerk Sappi,Ehingen (Donau),"Pulp, paper & wood",269.0321,2446 TJ biomass x 110 t/TJ
+2022-12,2022,Italy,Biomass combustion plant (LCP),PowerCrop S.p.A.,Russi,Power & heat,256.0118,2327 TJ biomass x 110 t/TJ
+2022-13,2022,Italy,Biomass combustion plant (LCP),Biomasse Crotone S.p.A. a socio unico,Crotone,Power & heat,253.1992,2302 TJ biomass x 110 t/TJ
+2022-14,2022,Germany,Waste incinerator (indicative),Thermische Abfallbehandlungsanlage,Bernburg,Waste incineration,229.32,63.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-15,2022,Hungary,Waste incinerator (indicative),MOHU BUDAPEST Zrt. - 1. Hulladékégetés,Budapest 15. ker.,Waste incineration,218.4,60.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-16,2022,Romania,Biomass combustion plant (LCP),SC BIOENERGY SUCEAVA SRL - LCP: SC Bioenergy Suceva IMA nr.1,Suceava,Power & heat,211.5447,1923 TJ biomass x 110 t/TJ
+2022-17,2022,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Bielefeld,Waste incineration,207.48,57.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-18,2022,Romania,Biomass combustion plant (LCP),SC BIOENERGY SUCEAVA SRL - LCP: SC Bioenergy Suceva IMA nr.2,Suceava,Power & heat,204.9792,1863 TJ biomass x 110 t/TJ
+2022-19,2022,Italy,Biomass combustion plant (LCP),SICET - Società Italiana Centrali ElettroTermiche S.r.l.,OSPITALE DI CADORE,Power & heat,201.63,1833 TJ biomass x 110 t/TJ
+2022-20,2022,Belgium,Waste incinerator (indicative),Sleco - Slib en co verwerkingsinstallatie - afvalverbrandingsinstallatie,Beveren,Waste incineration,192.92,53.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-21,2022,France,Biomass combustion plant (LCP),COGENERATION BIOMASSE DE NOVILLARS (INST A),NOVILLARS,Power & heat,192.4128,1749 TJ biomass x 110 t/TJ
+2022-22,2022,Sweden,Biomass combustion plant (LCP),Moskogen-kraftvärmeverk,KALMAR,Power & heat,188.1,1710 TJ biomass x 110 t/TJ
+2022-23,2022,Germany,Waste incinerator (indicative),Müllverbrennungsanlage (IED),Hameln,Waste incineration,185.64,51.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-24,2022,Finland,Biomass combustion plant (LCP),Kattila 1 (127 MW) ; Kattila 2 (60 MW),Rautjärvi,"Pulp, paper & wood",184.8,1680 TJ biomass x 110 t/TJ
+2022-25,2022,Belgium,Waste incinerator (indicative),Indaver Beveren 1412 verbrandingsinstallatie,Beveren-Kruibeke-Zwijndrecht,Waste incineration,174.72,48.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-26,2022,Sweden,Waste incinerator (indicative),P1,MARIESTAD,Waste incineration,172.9,47.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-27,2022,Spain,Waste incinerator (indicative),COMPLEJO MEDIOAMBIENTAL DE CERCEDA,ENCROBAS,Waste incineration,163.8,45.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-28,2022,Germany,Waste incinerator (indicative),Thermische Abfallverwertungs- u. -behandlungsanlage,Staßfurt,Waste incineration,163.8,45.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-29,2022,Italy,Biomass combustion plant (LCP),Tampieri Energie S.r.l.,FAENZA,Power & heat,163.1795,1483 TJ biomass x 110 t/TJ
+2022-30,2022,France,Waste incinerator (indicative),SMEDAR (VESTA) (INST A),LE GRAND QUEVILLY,Waste incineration,158.34,43.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-31,2022,Romania,Biomass combustion plant (LCP),SC BIO ELECTRICA TRANSILVANIA SRL - Punct de lucru RECI - LCP: Cos centrala termica biomasa- BIO ELECTRICA Transilvania,Reci,Power & heat,157.6692,1433 TJ biomass x 110 t/TJ
+2022-32,2022,Slovakia,Biomass combustion plant (LCP),"BUKÓZA ENERGO, a.s. - Energetický celok K1+ K2",Hencovce,Power & heat,156.0668,1419 TJ biomass x 110 t/TJ
+2022-33,2022,Sweden,Waste incinerator (indicative),CFB-panna,ESLÖV,Waste incineration,145.6,40.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-34,2022,Sweden,Waste incinerator (indicative),P7,MARIESTAD,Waste incineration,131.04,36.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-35,2022,Sweden,Waste incinerator (indicative),P6,VETLANDA,Waste incineration,123.76,34.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-36,2022,Spain,Waste incinerator (indicative),UTE LAS LOMAS,MADRID,Waste incineration,123.76,34.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-37,2022,France,Waste incinerator (indicative),SIAAP (COLOMBES) (INST A),COLOMBES,Waste incineration,119.028,32.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-38,2022,Italy,Biomass combustion plant (LCP),BioPower Sardegna s.r.l.,OTTANA,Power & heat,115.1269,1047 TJ biomass x 110 t/TJ
+2022-39,2022,Sweden,Waste incinerator (indicative),P1,Bro,Waste incineration,112.84,31.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-40,2022,Lithuania,Biomass combustion plant (LCP),Utena district boiler,Utena,Power & heat,109.89,999 TJ biomass x 110 t/TJ
+2022-41,2022,Spain,Waste incinerator (indicative),ZABALGARBI,ALONSOTEGI,Waste incineration,109.2,30.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-42,2022,Belgium,Waste incinerator (indicative),Gentse Warmtecentrale - verbrandingsinstallatie,Gent,Waste incineration,109.2,30.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-43,2022,Luxembourg,Waste incinerator (indicative),CHPII,Sanem,Waste incineration,109.2,30.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-44,2022,Finland,Biomass combustion plant (LCP),"Kattila C5 , 109 MW (turve)",Kokkola,Power & heat,107.36,976 TJ biomass x 110 t/TJ
+2022-45,2022,Finland,Waste incinerator (indicative),päästöt ilmaan,Lahti,Waste incineration,105.56,29.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-46,2022,Finland,Waste incinerator (indicative),"Päästöt ilmaan, kuukausipäästöt",Leppävirta,Waste incineration,103.74,28.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-47,2022,Lithuania,Biomass combustion plant (LCP),Mažeikiai boiler,Mažeikiai,Power & heat,103.51,941 TJ biomass x 110 t/TJ
+2022-48,2022,Italy,Biomass combustion plant (LCP),BioPower Sardegna s.r.l.,OTTANA,Power & heat,100.2129,911 TJ biomass x 110 t/TJ
+2022-49,2022,Germany,Waste incinerator (indicative),thermische Restabfallbehandlungsanlage (RABA),Zella-Mehlis,Waste incineration,94.64,26.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-50,2022,Lithuania,Biomass combustion plant (LCP),Marijampolė district boiler,Marijampolė,Power & heat,93.39,849 TJ biomass x 110 t/TJ
+2022-51,2022,Denmark,Waste incinerator (indicative),"furnace6, Argo - Roskilde kraftvarmeværk",Roskilde,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-52,2022,Finland,Waste incinerator (indicative),Jätteenpolttolaitoksen päästöt ilmaan,Mustasaari,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-53,2022,Belgium,Waste incinerator (indicative),E-Wood - verbrandingsinstallatie,Beveren,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-54,2022,Spain,Waste incinerator (indicative),Complejo Medioambiental de Gipuzkoa Fase 1 (CMG1)_linea1y2,Donostia-San Sebastián,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-55,2022,Belgium,Waste incinerator (indicative),Bionerga verbrandingsoven Beringen - verbrandingsinstallatie,Beringen,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-56,2022,France,Waste incinerator (indicative),PAPREC (EX CNIM THIVERVAL GRIGNON) (INST A),THIVERVAL GRIGNON,Waste incineration,90.272,24.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-57,2022,Czechia,Biomass combustion plant (LCP),"Teplarna Strakonice, a.s.",Strakonice,Power & heat,89.9758,818 TJ biomass x 110 t/TJ
+2022-58,2022,Italy,Waste incinerator (indicative),BIPAN S.P.A.,BICINICCO,Waste incineration,87.36,24.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-59,2022,France,Waste incinerator (indicative),SYTRAIVAL UIOM VILLEFRANCHE (INST A),VILLEFRANCHE SUR SAONE,Waste incineration,81.9,22.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-60,2022,Finland,Waste incinerator (indicative),Päästöt ilmaan,Tampere,Waste incineration,80.08,22.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-61,2022,Germany,Waste incinerator (indicative),Beseitigung/Verwertung nicht gef. Abfälle > 3 t/h,Eschbach,Waste incineration,80.08,22.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-62,2022,France,Waste incinerator (indicative),SYNERVAL (EX SEC) (INST A),LE MANS,Waste incineration,76.44,21.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-63,2022,Belgium,Waste incinerator (indicative),I.V.B.O. - verbrandingsinstallatie,Brugge,Waste incineration,76.44,21.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-64,2022,Italy,Waste incinerator (indicative),NEUTALIA EX ACCAM,Busto Arsizio,Waste incineration,76.44,21.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-65,2022,Sweden,Biomass combustion plant (LCP),Fittjaverket,NORSBORG,Power & heat,74.03,673 TJ biomass x 110 t/TJ
+2022-66,2022,France,Biomass combustion plant (LCP),IDEX VAR BIOMASSE (IVB) (INST A),BRIGNOLES,Power & heat,73.8089,671 TJ biomass x 110 t/TJ
+2022-67,2022,Lithuania,Waste incinerator (indicative),UAB Vilniaus kogeneracinė jėgainė,Vilnius,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-68,2022,Austria,Waste incinerator (indicative),Wirbelschichtkessel,Niklasdorf,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-69,2022,Denmark,Waste incinerator (indicative),"furnace5, Argo - Roskilde kraftvarmeværk",Roskilde,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-70,2022,France,Waste incinerator (indicative),CALCIA  SA (INST A),Cruas,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-71,2022,France,Waste incinerator (indicative),SOTRENOR (INST A),COURRIERES,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-72,2022,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Solingen,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-73,2022,France,Waste incinerator (indicative),STEP MÉTROPOLE DE LYON (INST A),PIERRE BENITE,Waste incineration,72.436,19.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-74,2022,Spain,Waste incinerator (indicative),INCINERADORA DE TARRAGONA,Tarragona,Waste incineration,69.888,19.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-75,2022,Lithuania,Biomass combustion plant (LCP),Druskininkai district boiler,Druskininkai,Power & heat,69.74,634 TJ biomass x 110 t/TJ
+2022-76,2022,France,Waste incinerator (indicative),VALOMED (INST A),ANTIBES,Waste incineration,69.16,19.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-77,2022,Germany,Waste incinerator (indicative),Wirbelschichtofenanlage zur Verbrennung von Klärschlamm,Bottrop,Waste incineration,67.34,18.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-78,2022,Spain,Waste incinerator (indicative),PLANTA INCINERADORA,Mataró,Waste incineration,66.4664,18.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-79,2022,Sweden,Biomass combustion plant (LCP),KVV-Djuped,HUDIKSVALL,Power & heat,65.78,598 TJ biomass x 110 t/TJ
+2022-80,2022,France,Waste incinerator (indicative),LUCANE BAYET (INST A),BAYET,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-81,2022,Spain,Waste incinerator (indicative),EDAR GALINDO,Sestao,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-82,2022,Belgium,Waste incinerator (indicative),ISVAG Intercommunale - verbrandingsinstallatie,Antwerpen,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-83,2022,France,Waste incinerator (indicative),SOBREC - UIOM (INST A),RENNES,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-84,2022,Germany,Waste incinerator (indicative),Müllverbrennungsanlage Hagen,Hagen,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-85,2022,Germany,Waste incinerator (indicative),Mehrstofffeuerungsanlage,Marsberg,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-86,2022,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Salzbergen,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-87,2022,Sweden,Biomass combustion plant (LCP),Solnaverket,SOLNA,Power & heat,65.45,595 TJ biomass x 110 t/TJ
+2022-88,2022,Lithuania,Biomass combustion plant (LCP),"VĮ ""Visagino energija""",Karlu k.,Power & heat,65.01,591 TJ biomass x 110 t/TJ
+2022-89,2022,Finland,Waste incinerator (indicative),Päästöt ilmaan,Salo,Waste incineration,64.064,17.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-90,2022,Luxembourg,Waste incinerator (indicative),CHPI,Sanem,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-91,2022,France,Waste incinerator (indicative),UIOM DE DOUCHY LES MINES (INST A),DOUCHY LES MINES,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-92,2022,France,Waste incinerator (indicative),VALORGIS (INST A),RUNGIS,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-93,2022,France,Waste incinerator (indicative),SIAAP SEINE AMONT (SAM) VALENTON (INST A),VALENTON,Waste incineration,60.7152,16.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-94,2022,France,Waste incinerator (indicative),HAGANIS (CVD) (INST A),METZ,Waste incineration,58.24,16.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-95,2022,France,Waste incinerator (indicative),SIRAC (INST A),COLOMBELLES,Waste incineration,58.24,16.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-96,2022,France,Waste incinerator (indicative),OCREAL - UIDND (INST A),LUNEL VIEL,Waste incineration,58.24,16.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-97,2022,Italy,Waste incinerator (indicative),A2A Ambiente S.p.A. (CR) - (EX. Linea Rete Impianti S.r.l.),Cremona,Waste incineration,58.24,16.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-98,2022,Poland,Waste incinerator (indicative),Zakład Unieszkodliwiania Odpadów Komunalnych w Białymstoku - Spalarnia odpadów komunalnych,Białystok,Waste incineration,56.42,15.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-99,2022,France,Biomass combustion plant (LCP),PLAINE COMMUNE ENERGIE (INST A),ST DENIS,Power & heat,56.0958,510 TJ biomass x 110 t/TJ
+2022-100,2022,France,Waste incinerator (indicative),UIOM ARTOIS COMM (INST A),LABEUVRIERE,Waste incineration,54.6,15.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-101,2022,Germany,Waste incinerator (indicative),Müllheizkraftwerk,Weißenhorn,Waste incineration,54.6,15.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-102,2022,Germany,Waste incinerator (indicative),Biomassekraftwerk,Flörsheim am Main,Waste incineration,54.6,15.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-103,2022,France,Waste incinerator (indicative),CMTV (EX ORISANE) (INST A),MAINVILLIERS,Waste incineration,54.6,15.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-104,2022,Czechia,Waste incinerator (indicative),"Plzenska teplarenska, a.s. - ZEVO Plzen",Chotíkov,Waste incineration,54.287,14.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-105,2022,Lithuania,Biomass combustion plant (LCP),UAB „Ikea Industry Lietuva“,Kazlu Ruda,"Pulp, paper & wood",53.13,483 TJ biomass x 110 t/TJ
+2022-106,2022,France,Waste incinerator (indicative),UIOM CHAVANOD (SILA) (INST A),CHAVANOD,Waste incineration,52.78,14.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-107,2022,France,Waste incinerator (indicative),SERIVEL (INST A),VERT LE GRAND,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-108,2022,France,Waste incinerator (indicative),LA MARTINIQUAISE DE VALORISATION S.A. (INST A),FORT DE FRANCE,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-109,2022,France,Waste incinerator (indicative),TRISALID (EX ORVADE) (INST A),SARAN,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-110,2022,France,Waste incinerator (indicative),ARC EN CIEL (UIOM) (INST A),COUERON,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-111,2022,Romania,Waste incinerator (indicative),"ENVISAN NV, Belgia Sucursala Pitesti - WI:",Comuna Oarja,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-112,2022,France,Waste incinerator (indicative),EVOLIA (INST A),NIMES,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-113,2022,Germany,Waste incinerator (indicative),ZWS-Abfallverbrennungsanlage Premnitz,Premnitz,Waste incineration,49.868,13.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-114,2022,France,Waste incinerator (indicative),CENTRALE ENERGIE DECHETS LIMOGES (INST A),LIMOGES,Waste incineration,49.14,13.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-115,2022,France,Waste incinerator (indicative),BIOSYNERGY (INST A),Gonfreville-l'Orcher,Waste incineration,48.776,13.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-116,2022,Germany,Waste incinerator (indicative),Ersatzbrennstoff-Heizkraftwerk,Gersthofen,Waste incineration,47.684,13.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-117,2022,Belgium,Waste incinerator (indicative),IVAGO - verbrandingsinstallatie,Gent,Waste incineration,47.32,13.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-118,2022,Austria,Waste incinerator (indicative),Biomasseheizkraftwerk FunderMax ND,Neudörfl,Waste incineration,46.228,12.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-119,2022,France,Biomass combustion plant (LCP),PLAINE COMMUNE ENERGIE (INST A),STAINS,Power & heat,45.6129,415 TJ biomass x 110 t/TJ
+2022-120,2022,France,Waste incinerator (indicative),FLAMOVAL CVE - SMFM (INST A),ARQUES,Waste incineration,45.5,12.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-121,2022,Sweden,Waste incinerator (indicative),KVV,STRÄNGNÄS,Waste incineration,45.5,12.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-122,2022,France,Waste incinerator (indicative),SERTRID (UIOM BOUROGNE) (INST A),BOUROGNE,Waste incineration,45.136,12.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-123,2022,Czechia,Biomass combustion plant (LCP),C-Energy Plana a.s.,Planá nad Lužnicí,Power & heat,44.9432,409 TJ biomass x 110 t/TJ
+2022-124,2022,France,Waste incinerator (indicative),FENIIX SUEZ RV ENERGIE RAMBERVILLERS (EX SOVVAD) (INST A),RAMBERVILLERS,Waste incineration,44.772,12.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-125,2022,Austria,Waste incinerator (indicative),TBA,Arnoldstein,Waste incineration,44.226,12.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-126,2022,Italy,Waste incinerator (indicative),ENOMONDO ,RAVENNA,Waste incineration,44.0804,12.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-127,2022,France,Waste incinerator (indicative),CVE - VALNOR (INST A),DUNKERQUE,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-128,2022,Czechia,Waste incinerator (indicative),TERMIZO a.s. - Spalovna komunalnich odpadu,Liberec (nečleněné město),Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-129,2022,Sweden,Waste incinerator (indicative),Panna 4,ÄNGELHOLM,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-130,2022,Sweden,Waste incinerator (indicative),Panna 5,ÄNGELHOLM,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-131,2022,France,Waste incinerator (indicative),STEP ST-FONS  (INST A),ST FONS,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-132,2022,Finland,Waste incinerator (indicative),Jätteenpolttokattila,Kotka,Waste incineration,41.5688,11.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-133,2022,Italy,Waste incinerator (indicative),Appia Energy S.r.l.,MASSAFRA,Waste incineration,41.5324,11.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-134,2022,France,Waste incinerator (indicative),CYDEC - GROUPE PAPREC (EX CGECP ) (INST A),ST OUEN L AUMONE,Waste incineration,41.496,11.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-135,2022,Germany,Waste incinerator (indicative),BWB Ruhleben Klärschlammverbrennung,Berlin,Waste incineration,40.8408,11.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-136,2022,France,Waste incinerator (indicative),SITCOM CÔTE SUD DES LANDES - UVE BÉNESSE (INST A),Bénesse-Maremne,Waste incineration,40.768,11.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-137,2022,France,Waste incinerator (indicative),UIOM DE MAUBEUGE (INST A),MAUBEUGE,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-138,2022,Poland,Waste incinerator (indicative),L1 - I-081246-0001/18,Szczecin,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-139,2022,Sweden,Waste incinerator (indicative),Panna 6,BOLLNÄS,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-140,2022,France,Waste incinerator (indicative),BEARN URBASER ENERGIE (INST A),LESCAR,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-141,2022,Germany,Waste incinerator (indicative),Müllheizkraftwerk,Tornesch,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-142,2022,Poland,Waste incinerator (indicative),L2 - I-081246-0001/18,Szczecin,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-143,2022,Slovakia,Waste incinerator (indicative),"Odvoz a likvidácia odpadu, a.s. - Spaľovňa TKO - Kotol 2",Bratislava - Ružinov,Waste incineration,39.676,10.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-144,2022,Slovakia,Waste incinerator (indicative),"Odvoz a likvidácia odpadu, a.s. - Spaľovňa TKO - Kotol 1",Bratislava - Ružinov,Waste incineration,39.676,10.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-145,2022,Germany,Waste incinerator (indicative),Thermische Abfallbehandlungsanlage,Rudolstadt,Waste incineration,38.584,10.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-146,2022,Sweden,Waste incinerator (indicative),P7,BORLÄNGE,Waste incineration,38.22,10.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-147,2022,Germany,Waste incinerator (indicative),Müllheizkraftwerk Rosenheim,Rosenheim,Waste incineration,38.22,10.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-148,2022,Denmark,Waste incinerator (indicative),"furnace3, REFA - Affaldsforbrændingsanlæg",Nykøbing F,Waste incineration,37.128,10.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-149,2022,Sweden,Biomass combustion plant (LCP),Akalla-panncentral,AKALLA,Power & heat,36.52,332 TJ biomass x 110 t/TJ
+2022-150,2022,France,Waste incinerator (indicative),SOVEES (INST A),STRASBOURG,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-151,2022,Sweden,Waste incinerator (indicative),Panna 3,KIRUNA,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-152,2022,France,Waste incinerator (indicative),METROPOLE ROUEN NDIE (EX CREA EMERAUDE) (INST A),LE PETIT QUEVILLY,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-153,2022,Denmark,Waste incinerator (indicative),"furnace2, Maabjerg Energy Center – BioHeat & Power A/S",Holstebro,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-154,2022,Denmark,Waste incinerator (indicative),"furnace1, Maabjerg Energy Center – BioHeat & Power A/S",Holstebro,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-155,2022,France,Waste incinerator (indicative),PAPREC ENERGIES 45 (EX ARCEVAL) (EX CIDEME) (INST A),GIEN,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-156,2022,France,Waste incinerator (indicative),SHMVD   (INST A),CHAUMONT,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-157,2022,Belgium,Waste incinerator (indicative),IMOG Harelbeke - verbrandingsinstallatie,Harelbeke,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-158,2022,Slovakia,Waste incinerator (indicative),"Kosit, a.s. - ZEVO Zariadenie pre energetické využitie odpadov - K1",Košice - Barca,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-159,2022,France,Waste incinerator (indicative),SIAAP (INST A),NOISY LE GRAND,Waste incineration,35.672,9.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-160,2022,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Erfurt,Waste incineration,35.49,9.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-161,2022,Slovakia,Waste incinerator (indicative),"Kosit, a.s. - ZEVO Zariadenie pre energetické využitie odpadov - K2",Košice - Barca,Waste incineration,34.944,9.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-162,2022,Sweden,Waste incinerator (indicative),Avfallspanna,ÅMOTFORS,Waste incineration,34.58,9.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-163,2022,Italy,Waste incinerator (indicative),A2A ambiente corteolona e genzone,CORTEOLONA,Waste incineration,34.216,9.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-164,2022,Italy,Waste incinerator (indicative),SIENA AMBIENTE SPA,POGGIBONSI,Waste incineration,34.034,9.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-165,2022,Poland,Waste incinerator (indicative),Instalacja Termicznego Przekształcania Osadów - ITPO,Gdańsk,Waste incineration,33.6154,9.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-166,2022,Denmark,Waste incinerator (indicative),"furnace4, I/S AffaldPlus, Næstved Affaldsenergi",Næstved,Waste incineration,33.488,9.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-167,2022,France,Biomass combustion plant (LCP),SDCB SAS (INST A),BAGNOLET,Power & heat,33.1408,301 TJ biomass x 110 t/TJ
+2022-168,2022,Bulgaria,Waste incinerator (indicative),Greenbarn Pestera waste incineration plant - Incinerator 1,Пещера,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-169,2022,France,Waste incinerator (indicative),SYTRADEM MONTEREAU FAULT YONNE (INST A),MONTEREAU FAULT YONNE,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-170,2022,Sweden,Waste incinerator (indicative),AFB,AVESTA,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-171,2022,France,Waste incinerator (indicative),SYTTOM 19 - CNIM (INST A),ST PANTALEON DE LARCHE,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-172,2022,Belgium,Waste incinerator (indicative),I.V.O.O. - verbrandingsinstallatie,Oostende,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-173,2022,Bulgaria,Biomass combustion plant (LCP),Solvay sodi power station - Plant  2,Девня,Power & heat,31.46,286 TJ biomass x 110 t/TJ
+2022-174,2022,France,Waste incinerator (indicative),VAL''ERGIE (EX.NANCY ENERGIE) À  LUDRES (INST A),LUDRES,Waste incineration,30.94,8.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-175,2022,Italy,Waste incinerator (indicative),AMIU TARANTO,Statte,Waste incineration,30.3212,8.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-176,2022,France,Biomass combustion plant (LCP),COMPAGNIE DE CHAUFFAGE INTERCOMMUNALE DE L'AGGLOMERATION GRENOBLOISE CC (INST A),EYBENS,Power & heat,29.5098,268 TJ biomass x 110 t/TJ
+2022-177,2022,Belgium,Waste incinerator (indicative),four d'incinération,Virginal-Samme,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-178,2022,Sweden,Waste incinerator (indicative),N1+N2,LANDSKRONA,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-179,2022,Germany,Waste incinerator (indicative),Müllheizkraftwerk,Neustadt in Holstein,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-180,2022,France,Waste incinerator (indicative),VALINEA (UIOM MONTBÉLIARD) (INST A),MONTBELIARD,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-181,2022,Sweden,Waste incinerator (indicative),BFB KVV Nynäshamn,NYNÄSHAMN,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-182,2022,Italy,Waste incinerator (indicative),GEOFOR SPA,PISA,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-183,2022,Portugal,Waste incinerator (indicative),PT0022 WI - Linha 2,Santa Cruz,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-184,2022,Portugal,Waste incinerator (indicative),PT0019 WI - Linha 1,Santa Cruz,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-185,2022,France,Waste incinerator (indicative),INOVA OPÉRATIONS (INST A),PITHIVIERS,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-186,2022,France,Waste incinerator (indicative),SIDEPAQ-BRIEC (UIOM) (INST A),BRIEC,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-187,2022,Sweden,Waste incinerator (indicative),Panna 5,EKSJÖ,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-188,2022,Belgium,Waste incinerator (indicative),MIROM Roeselare - verbrandingsinstallatie,Roeselare,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-189,2022,France,Waste incinerator (indicative),UIOM CDA DE LA ROCHELLE (SETRAD ONYX) (INST A),LA ROCHELLE,Waste incineration,28.4648,7.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-190,2022,France,Waste incinerator (indicative),VALCOR UIOM (EX SICOM SUD-EST FINISTERE) (INST A),CONCARNEAU,Waste incineration,28.392,7.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-191,2022,France,Biomass combustion plant (LCP),VAULX EN VELIN VILLEURBANNE ENERGIES (INST A),VAULX EN VELIN,Power & heat,28.2947,257 TJ biomass x 110 t/TJ
+2022-192,2022,Poland,Waste incinerator (indicative),"Zakład Unieszkodliwiania Odpadów ""Gwarków"" OUZ-2 - OUZ-2 KRUGER",Warszawa,Waste incineration,27.4456,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-193,2022,France,Waste incinerator (indicative),VALAUBIA (INST A),LA CHAPELLE ST LUC,Waste incineration,27.3,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-194,2022,Sweden,Waste incinerator (indicative),Kraftvärmepannan,SALA,Waste incineration,27.3,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-195,2022,France,Waste incinerator (indicative),UIOM DE PASSY (INST A),PASSY,Waste incineration,27.3,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-196,2022,Germany,Waste incinerator (indicative),Anlage zum Verbrennen von Sekundärstoffen,Bremen,Waste incineration,26.936,7.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-197,2022,Belgium,Waste incinerator (indicative),Cogénération,Virton,Waste incineration,26.572,7.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-198,2022,France,Waste incinerator (indicative),COSYNERGIE53(SMECO) CVED CONSEIL DÉPART (INST A),PONTMAIN,Waste incineration,26.208,7.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-199,2022,Sweden,Waste incinerator (indicative),panna Block 3,SKÖVDE,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-200,2022,France,Waste incinerator (indicative),IDEX ENVIRONNEMENT BRETAGNE(EX SYND) (INST A),TADEN,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-201,2022,Sweden,Waste incinerator (indicative),FP2,LJUNGBY,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-202,2022,France,Waste incinerator (indicative),SMITRED OUEST D''ARMOR - UIOM PLUZUNET (INST A),PLUZUNET,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-203,2022,Germany,Waste incinerator (indicative),Heizwerk Minden,Minden,Waste incineration,25.116,6.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-204,2022,France,Waste incinerator (indicative),SAVE (EX SAI) CORNILLE (INST A),CORNILLE,Waste incineration,24.388,6.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-205,2022,Sweden,Biomass combustion plant (LCP),LHVC,LUND,Power & heat,24.09,219 TJ biomass x 110 t/TJ
+2022-206,2022,Germany,Waste incinerator (indicative),Feuerungsanlage,Bodenfelde,Waste incineration,24.024,6.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-207,2022,Sweden,Biomass combustion plant (LCP),Björksätra-Kraftvärmeverk,SANDVIKEN,Power & heat,23.98,218 TJ biomass x 110 t/TJ
+2022-208,2022,Belgium,Waste incinerator (indicative),Four d'incinération 2,Virginal-Samme,Waste incineration,23.66,6.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-209,2022,France,Waste incinerator (indicative),INCINERATEUR CIE DES EAUX ET DE L''OZONE (INST A),LA SEYNE SUR MER,Waste incineration,23.0412,6.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-210,2022,Denmark,Waste incinerator (indicative),"furnace1, I/S KRAFTVARMEVÆRK THISTED",Thisted,Waste incineration,22.932,6.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-211,2022,Italy,Waste incinerator (indicative),LADURNER SRL,MONTALE,Waste incineration,22.75,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-212,2022,Belgium,Waste incinerator (indicative),Bionerga verbrandingsoven Houthalen - verbrandingsinstallatie,Houthalen-Helchteren,Waste incineration,22.568,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-213,2022,Germany,Waste incinerator (indicative),Beseitigung/Verwertung nicht gef. Abfälle > 3 t/h,Karlsruhe,Waste incineration,22.568,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-214,2022,Sweden,Waste incinerator (indicative),HR140,HÄSSLEHOLM,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-215,2022,Italy,Waste incinerator (indicative),AISA IMPIANTI SPA,AREZZO,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-216,2022,Denmark,Waste incinerator (indicative),"furnace1, BIOFOS A/S Renseanlæg Avedøre Slamforbrænding",Hvidovre,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-217,2022,Sweden,Waste incinerator (indicative),Avfallspanna,KÖPING,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-218,2022,Sweden,Waste incinerator (indicative),P6,BORLÄNGE,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-219,2022,France,Waste incinerator (indicative),UIOM COLMAR (SITDCE) (INST A),COLMAR,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-220,2022,Sweden,Waste incinerator (indicative),Stegeholmsverket Panna 5,VÄSTERVIK,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-221,2022,Denmark,Waste incinerator (indicative),"furnace1, I/S AffaldPlus, Slagelse Affaldsenergi",Slagelse,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-222,2022,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage Gut Großlappen,München,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-223,2022,Poland,Waste incinerator (indicative),Zakład w Olszówce - Zakład w Olszówce,Golub-Dobrzyń,Waste incineration,21.476,5.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-224,2022,Spain,Biomass combustion plant (LCP),TABLEROS LOSÁN-PLANTA DE COGENERACIÓN,SORIA,"Pulp, paper & wood",21.0097,191 TJ biomass x 110 t/TJ
+2022-225,2022,Denmark,Waste incinerator (indicative),"furnace2, Fjernvarme Horsens A/S",Horsens,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-226,2022,Denmark,Waste incinerator (indicative),"furnace1, Fjernvarme Horsens A/S",Horsens,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-227,2022,Germany,Waste incinerator (indicative),Heizkraftwerk Grubenweg,Braunsbedra,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-228,2022,France,Waste incinerator (indicative),CABT - SETOM - UIDND (INST A),SETE,Waste incineration,20.384,5.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-229,2022,France,Waste incinerator (indicative),KERVAL CENTRE ARMOR EX SMICTOM (UIOM) (INST A),LAMBALLE,Waste incineration,20.384,5.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-230,2022,France,Waste incinerator (indicative),SYTEVOM (UIOM) NOIDANS LE FERROUX (INST A),NOIDANS LE FERROUX,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-231,2022,Sweden,Waste incinerator (indicative),FB1,SANDVIKEN,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-232,2022,Sweden,Waste incinerator (indicative),FB2,SANDVIKEN,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-233,2022,Denmark,Waste incinerator (indicative),"furnace2, Renosyd i/s",Skanderborg,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-234,2022,France,Waste incinerator (indicative),EAU DU PONANT SPL (INST A),BREST,Waste incineration,19.656,5.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-235,2022,France,Waste incinerator (indicative),SIVOM CANTONS DU PAYS DE BORN - UIOM PON (INST A),PONTENX LES FORGES,Waste incineration,19.4012,5.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-236,2022,France,Waste incinerator (indicative),CORREZE ENERGIES (INST A),ROSIERS D EGLETONS,Waste incineration,19.292,5.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-237,2022,Germany,Waste incinerator (indicative),Kraftwerk Großaitingen,Großaitingen,Waste incineration,19.292,5.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-238,2022,Poland,Waste incinerator (indicative),Grupowa Oczyszczalnia Ścieków Łódzkiej Aglomeracji Miejskiej - Spalarnia ITPO_L1,Łódź,Waste incineration,19.11,5.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-239,2022,Poland,Waste incinerator (indicative),Grupowa Oczyszczalnia Ścieków Łódzkiej Aglomeracji Miejskiej - Spalarnia ITPO_L2,Łódź,Waste incineration,19.11,5.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-240,2022,France,Waste incinerator (indicative),SYBERT UIOM (INST A),BESANCON,Waste incineration,18.4184,5.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-241,2022,Sweden,Biomass combustion plant (LCP),Skogås-Värmeverk,Skogås,Power & heat,18.37,167 TJ biomass x 110 t/TJ
+2022-242,2022,France,Biomass combustion plant (LCP),IDEX LA DEFENSE (INST A),NANTERRE,Power & heat,18.2428,166 TJ biomass x 110 t/TJ
+2022-243,2022,France,Waste incinerator (indicative),MO’UVE (EX SUEZ RV ENERGIE (EX NOVERGIE)) (INST A),MONTAUBAN,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-244,2022,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage Emter,Altenstadt,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-245,2022,Denmark,Waste incinerator (indicative),"furnace1, Frederikshavn Affald A/S",Frederikshavn,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-246,2022,Slovenia,Waste incinerator (indicative),sežigalnica Energetika Celje,Celje,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-247,2022,Belgium,Waste incinerator (indicative),DECIDE Marie Curielaan - verbrandingsinstallatie,Oostende,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-248,2022,Denmark,Waste incinerator (indicative),"furnace2, Aars Fjernvarme Amba",Aars,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-249,2022,France,Waste incinerator (indicative),SYDOM (TRI ET UIOM) (INST A),LONS LE SAUNIER,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-250,2022,France,Waste incinerator (indicative),UIOM MARIGNIER - SIVOM RÉGION CLUSES (INST A),MARIGNIER,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-251,2022,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage,Neu-Ulm,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-252,2022,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage,Niederzier,Waste incineration,17.108,4.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-253,2022,Denmark,Waste incinerator (indicative),"furnace1, REFA - Affaldsforbrændingsanlæg",Nykøbing F,Waste incineration,16.744,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-254,2022,Denmark,Waste incinerator (indicative),"furnace2, REFA - Affaldsforbrændingsanlæg",Nykøbing F,Waste incineration,16.744,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-255,2022,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage,Wuppertal,Waste incineration,16.744,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-256,2022,Portugal,Waste incinerator (indicative),Central de Valorização Energética,Angra do Heroísmo,Waste incineration,16.6348,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-257,2022,Denmark,Waste incinerator (indicative),"furnace2, I/S AffaldPlus, Næstved Affaldsenergi",Næstved,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-258,2022,France,Waste incinerator (indicative),SERTE DE THONON LES BAINS - INCINÉRATEUR (INST A),THONON LES BAINS,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-259,2022,Denmark,Waste incinerator (indicative),"furnace3, I/S AffaldPlus, Næstved Affaldsenergi",Næstved,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-260,2022,Denmark,Waste incinerator (indicative),"furnace1, Renosyd i/s",Skanderborg,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-261,2022,France,Waste incinerator (indicative),SITTOM-MI   (UIOM DE PONTIVY) (INST A),LE SOURN,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-262,2022,Hungary,Biomass combustion plant (LCP),Magyar Cukor Zrt. - 1. GŐZ ÉS VILLAMOSENERGIA TERMELÉS,Kaposvár,Power & heat,15.9976,145 TJ biomass x 110 t/TJ
+2022-263,2022,Denmark,Waste incinerator (indicative),"furnace2, HAMMEL FJERNVARME A M B A",Hammel,Waste incineration,15.652,4.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-264,2022,Spain,Waste incinerator (indicative),INCINERADORA DE GIRONA,Girona,Waste incineration,15.6156,4.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-265,2022,Italy,Waste incinerator (indicative),ECO-MISTRAL SRL,SPILIMBERGO,Waste incineration,15.601,4.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-266,2022,Netherlands,Biomass combustion plant (LCP),"FrieslandCampina (Borculo),Ketel 2 nieuw,Ketel E,|Ketel 3 nieuw",Borculo,Power & heat,15.3641,140 TJ biomass x 110 t/TJ
+2022-267,2022,Sweden,Waste incinerator (indicative),Avfallspanna,FINSPÅNG,Waste incineration,15.288,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-268,2022,France,Waste incinerator (indicative),UIOM PLOUHARNEL (INST A),PLOUHARNEL,Waste incineration,15.288,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-269,2022,France,Waste incinerator (indicative),SOGAD - LE PASSAGE (INST A),LE PASSAGE,Waste incineration,15.288,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-270,2022,Italy,Waste incinerator (indicative),Ecowatt Vidardo S.r.l.,CASTIRAGA VIDARDO,Waste incineration,15.2152,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-271,2022,Italy,Waste incinerator (indicative),BIOTER S.R.L.,TERNI,Waste incineration,15.1424,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-272,2022,Belgium,Waste incinerator (indicative),Cogénération,Clermont,Waste incineration,14.7875,4.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-273,2022,Romania,Waste incinerator (indicative),SC ALVI SERV SRL - WI:,Arad,Waste incineration,14.742,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-274,2022,France,Waste incinerator (indicative),SOCIETE DES EAUX DE MELUN (EX CAMVS) (INST A),DAMMARIE LES LYS,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-275,2022,Bulgaria,Waste incinerator (indicative),Lukoil waste incineration plant - Incinerator 1,Бургас,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-276,2022,Bulgaria,Waste incinerator (indicative),Lukoil waste incineration plant - Incinerator 2,Бургас,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-277,2022,Sweden,Waste incinerator (indicative),Stegeholmsverket Panna 3,VÄSTERVIK,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-278,2022,Sweden,Waste incinerator (indicative),CFB-panna,LOMMA,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-279,2022,Sweden,Waste incinerator (indicative),Stegeholmsverket Panna 4,VÄSTERVIK,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-280,2022,France,Waste incinerator (indicative),SMICTOM SE - UIOM/CVED VITRE -NOVERGIE (INST A),VITRE,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-281,2022,France,Waste incinerator (indicative),SIRCOB-CARHAIX (UIOM) (INST A),CARHAIX PLOUGUER,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-282,2022,France,Waste incinerator (indicative),REMIVAL (INST A),REIMS,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-283,2022,Belgium,Waste incinerator (indicative),Greenpower Oostende - Electrawinds - verbrandingsinstallatie,Oostende,Waste incineration,14.4144,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-284,2022,France,Biomass combustion plant (LCP),SOC CHAUFFE COMBUST REPAR APPAREIL MECAN (INST A),REIMS,Power & heat,14.2999,130 TJ biomass x 110 t/TJ
+2022-285,2022,Austria,Waste incinerator (indicative),Wirbelschichtofen,Fürnitz,Waste incineration,14.196,3.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-286,2022,Belgium,Waste incinerator (indicative),Chaudière de cogénération biomasse,Amblève,Waste incineration,13.832,3.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-287,2022,Slovenia,Biomass combustion plant (LCP),VIPAP R,Krško,"Pulp, paper & wood",13.6778,124 TJ biomass x 110 t/TJ
+2022-288,2022,Belgium,Waste incinerator (indicative),Unilin Wielsbeke afvalverbrandingsinstallatie - verbrandingsinstallatie,Wielsbeke,Waste incineration,13.65,3.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-289,2022,France,Waste incinerator (indicative),VEOLIA EAU GINESTOUS INCINÉRATION BOUES (INST A),TOULOUSE,Waste incineration,13.104,3.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-290,2022,Sweden,Waste incinerator (indicative),Panna 1,BOLLNÄS,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-291,2022,Sweden,Waste incinerator (indicative),Panna 2,BOLLNÄS,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-292,2022,Denmark,Waste incinerator (indicative),"furnace1, Aars Fjernvarme Amba",Aars,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-293,2022,France,Waste incinerator (indicative),UIOM CYCLERGIE (INST A),PAILLE,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-294,2022,France,Waste incinerator (indicative),SUEZ RV ENERGIE (EX NOVERGIE) (INST A),Amilly,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-295,2022,Belgium,Waste incinerator (indicative),DeCiDe - verbrandingsinstallatie,Oostende,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-296,2022,Hungary,Waste incinerator (indicative),NHSZ Polgári Erőmű Kft. - 1. gumihulladék energetikai hasznosítás,Polgár,Waste incineration,12.376,3.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-297,2022,France,Biomass combustion plant (LCP),SA SUCRERIES RHUMERIES DE MARIE GALANTE (INST A),GRAND BOURG,Power & heat,11.5139,105 TJ biomass x 110 t/TJ
+2022-298,2022,Poland,Waste incinerator (indicative),STRUGA S.A. - Spalarnia,Jezuicka Struga,Waste incineration,11.284,3.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-299,2022,France,Waste incinerator (indicative),PREVAL HD UIOM (INST A),PONTARLIER,Waste incineration,11.284,3.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-300,2022,France,Waste incinerator (indicative),GRAND POITIERS UVE (EX CAP UIOM) (INST A),POITIERS,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-301,2022,France,Waste incinerator (indicative),AUREADE LA VEUVE (INST A),LA VEUVE,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-302,2022,Sweden,Waste incinerator (indicative),P7,NYBRO,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-303,2022,France,Waste incinerator (indicative),SIAM ST THIBAULT DES VIGNES (INST A),ST THIBAULT DES VIGNES,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-304,2022,Cyprus,Waste incinerator (indicative),"CBp Cyprus Ltd, Pyrolysis Plant",LEMESOS,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-305,2022,Sweden,Waste incinerator (indicative),Samförbränningspanna,SÄFFLE,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-306,2022,Germany,Waste incinerator (indicative),TREA I -  EBS-Abfallverbrennungsanlage,"Gießen, Universitätsstadt",Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-307,2022,Germany,Waste incinerator (indicative),TREA II - Heizkraftwerk Am Atzelbusch,"Gießen, Universitätsstadt",Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-308,2022,France,Waste incinerator (indicative),EDELWEISS (STEP CODAH) (INST A),LE HAVRE,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-309,2022,France,Waste incinerator (indicative),SONIRVAL - VALEST (INST A),FOURCHAMBAULT,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-310,2022,Sweden,Biomass combustion plant (LCP),Draken-hetvattencentral,KALMAR,Power & heat,10.824,98 TJ biomass x 110 t/TJ
+2022-311,2022,Romania,Biomass combustion plant (LCP),SC GETEC SERVICII ENERGETICE SRL - LCP: cos nr. 1,Podari,Power & heat,10.7158,97 TJ biomass x 110 t/TJ
+2022-312,2022,Belgium,Waste incinerator (indicative),Aquafin Brugge 1 - verbrandingsinstallatie,Brugge,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-313,2022,Italy,Waste incinerator (indicative),Agripower S.p.A.,Cremona,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-314,2022,Sweden,Waste incinerator (indicative),Avfallsförbränning i Mora,MORA,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-315,2022,France,Biomass combustion plant (LCP),ENGIE ENERGIE SERVICES (INST A),COMPIEGNE,Power & heat,8.9175,81 TJ biomass x 110 t/TJ
+2022-316,2022,Sweden,Biomass combustion plant (LCP),Årsta-Värmeverket,ÅRSTA,Power & heat,8.778,80 TJ biomass x 110 t/TJ
+2022-317,2022,France,Biomass combustion plant (LCP),ENERLIS (INST A),LES ULIS,Power & heat,8.6462,79 TJ biomass x 110 t/TJ
+2022-318,2022,Denmark,Waste incinerator (indicative),"furnace1, HAMMEL FJERNVARME A M B A",Hammel,Waste incineration,8.372,2.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-319,2022,Sweden,Biomass combustion plant (LCP),P4,ESLÖV,Power & heat,7.546,69 TJ biomass x 110 t/TJ
+2022-320,2022,France,Biomass combustion plant (LCP),KRONENBOURG SUPPLY COMPANY (INST A),OBERNAI,Power & heat,7.258,66 TJ biomass x 110 t/TJ
+2022-321,2022,Belgium,Waste incinerator (indicative),Biopower Oostende - verbrandingsinstallatie klein,Oostende,Waste incineration,7.2072,2.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-322,2022,France,Biomass combustion plant (LCP),DS SMITH PAPER KAYSERSBERG (INST A),KAYSERSBERG,Power & heat,5.8633,53 TJ biomass x 110 t/TJ
+2022-323,2022,Italy,Waste incinerator (indicative),GIDA SPA,Prato,Waste incineration,4.6228,1.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2022-324,2022,Sweden,Biomass combustion plant (LCP),Vilundaverket,UPPLANDS VÄSBY,Power & heat,4.433,40 TJ biomass x 110 t/TJ
+2022-325,2022,Poland,Biomass combustion plant (LCP),Kotlownia Rejonowa Nr 1 - O-004374-0001/16,Słupsk,Power & heat,3.828,35 TJ biomass x 110 t/TJ
+2022-326,2022,Germany,Biomass combustion plant (LCP),Heizkraftwerk der Anl. zur Herst. von Zucker,Zeitz,Power & heat,3.7886,34 TJ biomass x 110 t/TJ
+2022-327,2022,Sweden,Biomass combustion plant (LCP),Säbyverket,JÄRFÄLLA,Power & heat,2.816,26 TJ biomass x 110 t/TJ
+2022-328,2022,Poland,Biomass combustion plant (LCP),Energetyka Cieplna Sp. z o.o. Ciepłownia Miejska - O-000293-0003/16,Skierniewice,Power & heat,2.244,20 TJ biomass x 110 t/TJ
+2022-329,2022,France,Biomass combustion plant (LCP),CARTONNERIE GONDARDENNES (INST A),WARDRECQUES,Power & heat,2.233,20 TJ biomass x 110 t/TJ
+2024-1,2024,Germany,Biomass combustion plant (LCP),Heizkraftwerk,Rosenthal am Rennsteig,"Pulp, paper & wood",878.68,7988 TJ biomass x 110 t/TJ
+2024-2,2024,Ireland,Biomass combustion plant (LCP),Edenderry Power,Offaly,Power & heat,515.8318,4689 TJ biomass x 110 t/TJ
+2024-3,2024,Italy,Biomass combustion plant (LCP),Mercure S.R.L.,LAINO BORGO,Power & heat,420.9535,3827 TJ biomass x 110 t/TJ
+2024-4,2024,France,Biomass combustion plant (LCP),ALBIOMA GALION (INST A),TRINITE,Power & heat,319.7428,2907 TJ biomass x 110 t/TJ
+2024-5,2024,Italy,Biomass combustion plant (LCP),Sorgenia Bioenergie S.p.A.,ARGENTA,Power & heat,317.0109,2882 TJ biomass x 110 t/TJ
+2024-6,2024,Italy,Biomass combustion plant (LCP),Biomasse Italia S.p.A. a socio unico,STRONGOLI,Power & heat,308.319,2803 TJ biomass x 110 t/TJ
+2024-7,2024,Italy,Biomass combustion plant (LCP),Biomasse Crotone S.p.A. a socio unico,Crotone,Power & heat,308.319,2803 TJ biomass x 110 t/TJ
+2024-8,2024,Germany,Biomass combustion plant (LCP),Heizkraftwerk Sappi,Ehingen (Donau),"Pulp, paper & wood",233.057,2119 TJ biomass x 110 t/TJ
+2024-9,2024,Germany,Waste incinerator (indicative),Thermische Abfallbehandlungsanlage,Bernburg,Waste incineration,229.32,63.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-10,2024,Finland,Biomass combustion plant (LCP),Kattila 10,Kemi,"Pulp, paper & wood",228.8,2080 TJ biomass x 110 t/TJ
+2024-11,2024,Germany,Biomass combustion plant (LCP),BTB HHKW Neukölln Holzkessel DE 1-2 mit einer Dampfturbine (Gesamt FWL= 106MW),Neukölln,Power & heat,220.2232,2002 TJ biomass x 110 t/TJ
+2024-12,2024,Italy,Biomass combustion plant (LCP),SICET - Società Italiana Centrali ElettroTermiche S.r.l.,OSPITALE DI CADORE,Power & heat,220.11,2001 TJ biomass x 110 t/TJ
+2024-13,2024,Hungary,Waste incinerator (indicative),MOHU BUDAPEST Zrt. - 1. Hulladékégetés,Budapest 15. ker.,Waste incineration,218.4,60.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-14,2024,Germany,Waste incinerator (indicative),EBS-Heizkraftwerk,Eisenhüttenstadt,Waste incineration,218.4,60.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-15,2024,Belgium,Waste incinerator (indicative),Sleco - Slib en co verwerkingsinstallatie - afvalverbrandingsinstallatie,Beveren,Waste incineration,192.92,53.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-16,2024,Finland,Biomass combustion plant (LCP),Kattila 1 (127 MW) ; Kattila 2 (60 MW),Rautjärvi,"Pulp, paper & wood",182.6,1660 TJ biomass x 110 t/TJ
+2024-17,2024,Germany,Biomass combustion plant (LCP),Holzheizkraftwerk,Eberswalde,Power & heat,176.44,1604 TJ biomass x 110 t/TJ
+2024-18,2024,Belgium,Waste incinerator (indicative),Indaver Beveren 1412 verbrandingsinstallatie,Beveren-Kruibeke-Zwijndrecht,Waste incineration,174.72,48.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-19,2024,Sweden,Waste incinerator (indicative),P1,MARIESTAD,Waste incineration,172.9,47.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-20,2024,Sweden,Biomass combustion plant (LCP),Moskogen-kraftvärmeverk,KALMAR,Power & heat,163.8109,1489 TJ biomass x 110 t/TJ
+2024-21,2024,France,Waste incinerator (indicative),GREEN VALLEY ENERGIE (INST A),Golbey,Waste incineration,163.8,45.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-22,2024,Spain,Waste incinerator (indicative),COMPLEJO MEDIOAMBIENTAL DE CERCEDA,ENCROBAS,Waste incineration,163.8,45.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-23,2024,Germany,Waste incinerator (indicative),Thermische Abfallverwertungs- u. -behandlungsanlage,Staßfurt,Waste incineration,163.8,45.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-24,2024,Spain,Biomass combustion plant (LCP),PLANTA DE GENERACIÓN ELÉCTRICA CON BIOMASA DE 20MWE,MERIDA,Power & heat,161.3326,1467 TJ biomass x 110 t/TJ
+2024-25,2024,Romania,Biomass combustion plant (LCP),SC BIOENERGY SUCEAVA SRL - LCP: SC Bioenergy Suceva IMA nr.2,Suceava,Power & heat,160.422,1458 TJ biomass x 110 t/TJ
+2024-26,2024,Italy,Biomass combustion plant (LCP),PowerCrop S.p.A.,Russi,Power & heat,160.1446,1456 TJ biomass x 110 t/TJ
+2024-27,2024,Romania,Biomass combustion plant (LCP),SC BIOENERGY SUCEAVA SRL - LCP: SC Bioenergy Suceva IMA nr.1,Suceava,Power & heat,155.9051,1417 TJ biomass x 110 t/TJ
+2024-28,2024,Romania,Biomass combustion plant (LCP),SC BIO ELECTRICA TRANSILVANIA SRL - Punct de lucru RECI - LCP: Cos centrala termica biomasa- BIO ELECTRICA Transilvania,Reci,Power & heat,147.2,1338 TJ biomass x 110 t/TJ
+2024-29,2024,Sweden,Waste incinerator (indicative),CFB-panna,ESLÖV,Waste incineration,145.6,40.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-30,2024,Austria,Waste incinerator (indicative),Verbrennungslinie 3,Dürnrohr,Waste incineration,138.32,38.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-31,2024,Finland,Biomass combustion plant (LCP),K3 kattila 3 (Kvarner 81 MW),Savonlinna,Power & heat,136.4,1240 TJ biomass x 110 t/TJ
+2024-32,2024,Denmark,Waste incinerator (indicative),"furnace6, I/S VESTFORBRÆNDING, GLOSTRUP",Glostrup,Waste incineration,135.408,37.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-33,2024,Sweden,Waste incinerator (indicative),P7,MARIESTAD,Waste incineration,131.04,36.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-34,2024,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Hannover,Waste incineration,131.04,36.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-35,2024,Bulgaria,Biomass combustion plant (LCP),Solvay sodi power station - Plant  2,Девня,Power & heat,128.26,1166 TJ biomass x 110 t/TJ
+2024-36,2024,France,Waste incinerator (indicative),SENERVAL UIOM (INST A),Strasbourg,Waste incineration,120.12,33.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-37,2024,France,Waste incinerator (indicative),SEDIBEX (INST A),SANDOUVILLE,Waste incineration,120.12,33.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-38,2024,France,Waste incinerator (indicative),SIAAP (COLOMBES) (INST A),COLOMBES,Waste incineration,119.028,32.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-39,2024,Sweden,Waste incinerator (indicative),Panna 5,LINKÖPING,Waste incineration,116.48,32.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-40,2024,Denmark,Waste incinerator (indicative),"furnace5, I/S VESTFORBRÆNDING, GLOSTRUP",Glostrup,Waste incineration,116.48,32.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-41,2024,Sweden,Waste incinerator (indicative),P1,Bro,Waste incineration,112.84,31.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-42,2024,Finland,Biomass combustion plant (LCP),"Kattila C5 , 109 MW (turve)",Kokkola,Power & heat,112.2,1020 TJ biomass x 110 t/TJ
+2024-43,2024,Spain,Waste incinerator (indicative),ZABALGARBI,ALONSOTEGI,Waste incineration,109.2,30.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-44,2024,Italy,Biomass combustion plant (LCP),Tampieri Energie S.r.l.,FAENZA,Power & heat,107.3435,976 TJ biomass x 110 t/TJ
+2024-45,2024,Finland,Waste incinerator (indicative),päästöt ilmaan,Lahti,Waste incineration,105.56,29.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-46,2024,Finland,Waste incinerator (indicative),"Päästöt ilmaan, kuukausipäästöt",Leppävirta,Waste incineration,103.74,28.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-47,2024,Sweden,Waste incinerator (indicative),KVP8,,Waste incineration,101.92,28.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-48,2024,Germany,Biomass combustion plant (LCP),Biomassekraftwerk (56 MW),Sonnenstein,Power & heat,101.4817,923 TJ biomass x 110 t/TJ
+2024-49,2024,Sweden,Waste incinerator (indicative),Panna 4,LINKÖPING,Waste incineration,94.64,26.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-50,2024,Germany,Waste incinerator (indicative),thermische Restabfallbehandlungsanlage (RABA),Zella-Mehlis,Waste incineration,94.64,26.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-51,2024,Denmark,Waste incinerator (indicative),"furnace6, Argo - Roskilde kraftvarmeværk",Roskilde,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-52,2024,Belgium,Waste incinerator (indicative),Bionerga verbrandingsoven Beringen - verbrandingsinstallatie,Beringen,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-53,2024,Belgium,Waste incinerator (indicative),E-Wood - verbrandingsinstallatie,Beveren,Waste incineration,91.0,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-54,2024,Italy,Waste incinerator (indicative),A2A Trezzo Ambiente S.r.l.,Trezzo sull'Adda,Waste incineration,90.818,25.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-55,2024,Sweden,Biomass combustion plant (LCP),Solnaverket,SOLNA,Power & heat,89.639,815 TJ biomass x 110 t/TJ
+2024-56,2024,Italy,Waste incinerator (indicative),CONSORZIO INDUSTRIALE CACIP (Titolare Aut.) Tecnocasic S.p.A. (Gestore),CAPOTERRA,Waste incineration,88.3792,24.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-57,2024,Austria,Waste incinerator (indicative),Verbrennungslinie 1,Dürnrohr,Waste incineration,87.36,24.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-58,2024,Austria,Waste incinerator (indicative),Verbrennungslinie 2,Dürnrohr,Waste incineration,87.36,24.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-59,2024,Italy,Waste incinerator (indicative),BIPAN S.P.A.,BICINICCO,Waste incineration,87.36,24.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-60,2024,Sweden,Biomass combustion plant (LCP),Ångcentralen,KARLSHAMN,Power & heat,82.4076,749 TJ biomass x 110 t/TJ
+2024-61,2024,France,Waste incinerator (indicative),SYTRAIVAL UIOM VILLEFRANCHE (INST A),VILLEFRANCHE SUR SAONE,Waste incineration,81.9,22.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-62,2024,Finland,Waste incinerator (indicative),Päästöt ilmaan,Tampere,Waste incineration,80.08,22.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-63,2024,Sweden,Biomass combustion plant (LCP),Hässelbyverket-KVV,HÄSSELBY,Power & heat,77.9174,708 TJ biomass x 110 t/TJ
+2024-64,2024,France,Biomass combustion plant (LCP),LA ROCHETTE CARTONBOARD SAS (INST A),LA ROCHETTE,"Pulp, paper & wood",77.5349,705 TJ biomass x 110 t/TJ
+2024-65,2024,France,Waste incinerator (indicative),SYNERVAL (EX SEC) (INST A),LE MANS,Waste incineration,76.44,21.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-66,2024,Belgium,Waste incinerator (indicative),I.V.B.O. - verbrandingsinstallatie,Brugge,Waste incineration,76.44,21.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-67,2024,Italy,Waste incinerator (indicative),NEUTALIA EX ACCAM,Busto Arsizio,Waste incineration,76.44,21.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-68,2024,Poland,Waste incinerator (indicative),Paprec Energies Gdańsk Sp. z o.o.,Gdańsk,Waste incineration,74.62,20.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-69,2024,Austria,Waste incinerator (indicative),Wirbelschichtkessel,Niklasdorf,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-70,2024,Denmark,Waste incinerator (indicative),"furnace5, Argo - Roskilde kraftvarmeværk",Roskilde,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-71,2024,France,Waste incinerator (indicative),CALCIA  SA (INST A),Cruas,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-72,2024,France,Waste incinerator (indicative),SOTRENOR (INST A),COURRIERES,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-73,2024,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Solingen,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-74,2024,Italy,Waste incinerator (indicative),ECOLOGIA OGGI SPA,GIOIA TAURO,Waste incineration,72.8,20.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-75,2024,France,Waste incinerator (indicative),STEP MÉTROPOLE DE LYON (INST A),PIERRE BENITE,Waste incineration,72.436,19.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-76,2024,Spain,Waste incinerator (indicative),INCINERADORA DE TARRAGONA,Tarragona,Waste incineration,69.888,19.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-77,2024,Germany,Waste incinerator (indicative),Wirbelschichtofenanlage zur Verbrennung von Klärschlamm,Bottrop,Waste incineration,67.34,18.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-78,2024,Spain,Waste incinerator (indicative),PLANTA INCINERADORA,Mataró,Waste incineration,66.4664,18.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-79,2024,Germany,Waste incinerator (indicative),Biomasse-Heizkraftwerk Altenstadt,Altenstadt,Waste incineration,66.248,18.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-80,2024,Spain,Waste incinerator (indicative),EDAR GALINDO,Sestao,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-81,2024,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Salzbergen,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-82,2024,France,Waste incinerator (indicative),SOBREC - UIOM (INST A),RENNES,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-83,2024,Germany,Waste incinerator (indicative),Müllverbrennungsanlage Hagen,Hagen,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-84,2024,Belgium,Waste incinerator (indicative),4HamCogen - verbrandingsinstallatie,Tessenderlo-Ham,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-85,2024,Germany,Waste incinerator (indicative),Anlage zur thermischen Behandlung von nicht gefährlichen Abfällen,Seegebiet Mansfelder Land,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-86,2024,Germany,Waste incinerator (indicative),Mehrstofffeuerungsanlage,Marsberg,Waste incineration,65.52,18.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-87,2024,Finland,Waste incinerator (indicative),Päästöt ilmaan,Salo,Waste incineration,64.064,17.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-88,2024,France,Waste incinerator (indicative),CVE DE NOYELLES-SOUS-LENS (CALLERGIE) (INST A),NOYELLES SOUS LENS,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-89,2024,Poland,Waste incinerator (indicative),"ZZG - Zakład Zagospodarowania Odpadów ""Gwarków""",Warszawa,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-90,2024,Poland,Waste incinerator (indicative),"ZZG - Zakład Zagospodarowania Odpadów ""Gwarków""",Warszawa,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-91,2024,France,Waste incinerator (indicative),UIOM DE DOUCHY LES MINES (INST A),DOUCHY LES MINES,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-92,2024,France,Waste incinerator (indicative),CRISTAL ECO VALO (EX NOVERGIE) (INST A),CARRIERES SUR SEINE,Waste incineration,61.88,17.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-93,2024,France,Waste incinerator (indicative),SIAAP SEINE AMONT (SAM) VALENTON (INST A),VALENTON,Waste incineration,60.7152,16.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-94,2024,Italy,Waste incinerator (indicative),A2A Ambiente S.p.A. (CR) - (EX. Linea Rete Impianti S.r.l.),Cremona,Waste incineration,58.24,16.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-95,2024,Poland,Waste incinerator (indicative),Zakład Unieszkodliwiania Odpadów Komunalnych w Białymstoku - Spalarnia odpadów komunalnych,Białystok,Waste incineration,56.42,15.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-96,2024,Sweden,Biomass combustion plant (LCP),Akalla-panncentral,AKALLA,Power & heat,55.7964,507 TJ biomass x 110 t/TJ
+2024-97,2024,France,Waste incinerator (indicative),UIOM ARTOIS COMM (INST A),LABEUVRIERE,Waste incineration,54.6,15.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-98,2024,Germany,Waste incinerator (indicative),Biomassekraftwerk,Flörsheim am Main,Waste incineration,54.6,15.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-99,2024,France,Biomass combustion plant (LCP),PLAINE COMMUNE ENERGIE (INST A),ST DENIS,Power & heat,54.4025,495 TJ biomass x 110 t/TJ
+2024-100,2024,Sweden,Biomass combustion plant (LCP),Fittjaverket,NORSBORG,Power & heat,53.0123,482 TJ biomass x 110 t/TJ
+2024-101,2024,Sweden,Biomass combustion plant (LCP),KVV-Djuped,HUDIKSVALL,Power & heat,51.9882,473 TJ biomass x 110 t/TJ
+2024-102,2024,France,Biomass combustion plant (LCP),PLAINE COMMUNE ENERGIE (INST A),STAINS,Power & heat,51.8879,472 TJ biomass x 110 t/TJ
+2024-103,2024,France,Waste incinerator (indicative),LA MARTINIQUAISE DE VALORISATION S.A. (INST A),FORT DE FRANCE,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-104,2024,Belgium,Waste incinerator (indicative),IVM Sint-Laureinsesteenweg 29 - verbrandingsinstallatie,Eeklo,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-105,2024,France,Waste incinerator (indicative),ARC EN CIEL (UIOM) (INST A),COUERON,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-106,2024,Romania,Waste incinerator (indicative),"ENVISAN NV, Belgia Sucursala Pitesti - WI:",Comuna Oarja,Waste incineration,50.96,14.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-107,2024,Poland,Waste incinerator (indicative),ITPO Olsztyn,Olsztyn,Waste incineration,50.232,13.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-108,2024,Italy,Biomass combustion plant (LCP),BioPower Sardegna s.r.l.,OTTANA,Power & heat,50.0945,455 TJ biomass x 110 t/TJ
+2024-109,2024,Germany,Waste incinerator (indicative),Abfallheizkraftwerk Geiselbullach,Olching,Waste incineration,49.504,13.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-110,2024,France,Waste incinerator (indicative),CENTRALE ENERGIE DECHETS LIMOGES (INST A),LIMOGES,Waste incineration,49.14,13.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-111,2024,France,Waste incinerator (indicative),BIOSYNERGY (INST A),Gonfreville-l'Orcher,Waste incineration,48.776,13.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-112,2024,Germany,Waste incinerator (indicative),Ersatzbrennstoff-Heizkraftwerk,Gersthofen,Waste incineration,47.684,13.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-113,2024,Sweden,Waste incinerator (indicative),Panna 3,LINKÖPING,Waste incineration,47.32,13.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-114,2024,Sweden,Waste incinerator (indicative),Panna 2,LINKÖPING,Waste incineration,47.32,13.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-115,2024,Austria,Waste incinerator (indicative),Biomasseheizkraftwerk FunderMax ND,Neudörfl,Waste incineration,46.228,12.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-116,2024,France,Waste incinerator (indicative),FLAMOVAL CVE - SMFM (INST A),ARQUES,Waste incineration,45.5,12.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-117,2024,Sweden,Waste incinerator (indicative),P6,VETLANDA,Waste incineration,45.5,12.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-118,2024,Sweden,Waste incinerator (indicative),KVV,STRÄNGNÄS,Waste incineration,45.5,12.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-119,2024,France,Waste incinerator (indicative),SERTRID (UIOM BOUROGNE) (INST A),BOUROGNE,Waste incineration,45.136,12.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-120,2024,Austria,Waste incinerator (indicative),TBA,Arnoldstein,Waste incineration,44.226,12.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-121,2024,France,Waste incinerator (indicative),CVE - VALNOR (INST A),DUNKERQUE,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-122,2024,Sweden,Waste incinerator (indicative),Panna 4,ÄNGELHOLM,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-123,2024,Sweden,Waste incinerator (indicative),Panna 5,ÄNGELHOLM,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-124,2024,France,Waste incinerator (indicative),UIOM COLMAR (SITDCE) (INST A),COLMAR,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-125,2024,France,Waste incinerator (indicative),STEP ST-FONS  (INST A),ST FONS,Waste incineration,43.68,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-126,2024,Italy,Waste incinerator (indicative),ENOMONDO ,RAVENNA,Waste incineration,43.6072,12.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-127,2024,Italy,Biomass combustion plant (LCP),BioPower Sardegna s.r.l.,OTTANA,Power & heat,42.0903,383 TJ biomass x 110 t/TJ
+2024-128,2024,Italy,Waste incinerator (indicative),Brianza Energia Ambiente S.p.A.,Desio,Waste incineration,41.86,11.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-129,2024,Italy,Waste incinerator (indicative),Appia Energy S.r.l.,MASSAFRA,Waste incineration,41.5324,11.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-130,2024,Germany,Waste incinerator (indicative),BWB Ruhleben Klärschlammverbrennung,Berlin,Waste incineration,40.8408,11.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-131,2024,France,Waste incinerator (indicative),SITCOM CÔTE SUD DES LANDES - UVE BÉNESSE (INST A),Bénesse-Maremne,Waste incineration,40.768,11.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-132,2024,France,Waste incinerator (indicative),UIOM DE MAUBEUGE (INST A),MAUBEUGE,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-133,2024,Poland,Waste incinerator (indicative),L1 - I-081246-0001/18,Szczecin,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-134,2024,Sweden,Waste incinerator (indicative),Panna 6,BOLLNÄS,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-135,2024,France,Waste incinerator (indicative),BEARN URBASER ENERGIE (INST A),LESCAR,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-136,2024,Germany,Waste incinerator (indicative),Müllheizkraftwerk,Tornesch,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-137,2024,Poland,Waste incinerator (indicative),L2 - I-081246-0001/18,Szczecin,Waste incineration,40.04,11.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-138,2024,Germany,Waste incinerator (indicative),Thermische Abfallbehandlungsanlage,Rudolstadt,Waste incineration,38.584,10.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-139,2024,Sweden,Waste incinerator (indicative),P7,BORLÄNGE,Waste incineration,38.22,10.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-140,2024,France,Waste incinerator (indicative),SYTTOM 19 - CNIM (INST A),ST PANTALEON DE LARCHE,Waste incineration,38.22,10.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-141,2024,Germany,Waste incinerator (indicative),Müllheizkraftwerk Rosenheim,Rosenheim,Waste incineration,38.22,10.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-142,2024,Denmark,Waste incinerator (indicative),"furnace3, REFA - Affaldsforbrændingsanlæg",Nykøbing F,Waste incineration,37.128,10.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-143,2024,France,Waste incinerator (indicative),SOVEES (INST A),STRASBOURG,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-144,2024,France,Waste incinerator (indicative),EVNA (SUEZ SCHWEIGOUSE) (INST A),SCHWEIGHOUSE SUR MODER,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-145,2024,Sweden,Waste incinerator (indicative),Panna 3,KIRUNA,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-146,2024,France,Waste incinerator (indicative),METROPOLE ROUEN NDIE (EX CREA EMERAUDE) (INST A),LE PETIT QUEVILLY,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-147,2024,France,Waste incinerator (indicative),PAPREC ENERGIES 45 (EX ARCEVAL) (EX CIDEME) (INST A),GIEN,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-148,2024,Sweden,Waste incinerator (indicative),KVV,Östersund,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-149,2024,Belgium,Waste incinerator (indicative),IMOG Harelbeke - verbrandingsinstallatie,Harelbeke,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-150,2024,France,Waste incinerator (indicative),SHMVD   (INST A),CHAUMONT,Waste incineration,36.4,10.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-151,2024,France,Waste incinerator (indicative),LUCANE BAYET (INST A),BAYET,Waste incineration,36.1088,9.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-152,2024,France,Biomass combustion plant (LCP),COMPAGNIE DE CHAUFFAGE INTERCOMMUNALE DE L'AGGLOMERATION GRENOBLOISE CC (INST A),EYBENS,Power & heat,35.7263,325 TJ biomass x 110 t/TJ
+2024-153,2024,France,Waste incinerator (indicative),FENIIX SUEZ RV ENERGIE RAMBERVILLERS (EX SOVVAD) (INST A),RAMBERVILLERS,Waste incineration,35.672,9.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-154,2024,France,Waste incinerator (indicative),SIAAP (INST A),NOISY LE GRAND,Waste incineration,35.672,9.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-155,2024,Germany,Waste incinerator (indicative),Müllverbrennungsanlage,Erfurt,Waste incineration,35.49,9.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-156,2024,Sweden,Waste incinerator (indicative),Avfallspanna,ÅMOTFORS,Waste incineration,34.58,9.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-157,2024,Italy,Waste incinerator (indicative),A2A ambiente corteolona e genzone,CORTEOLONA,Waste incineration,34.216,9.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-158,2024,Italy,Waste incinerator (indicative),SIENA AMBIENTE SPA,POGGIBONSI,Waste incineration,34.034,9.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-159,2024,France,Waste incinerator (indicative),SYNDICAT INTERCOMMUNAL DU LITTORAL SIL (INST A),ECHILLAIS,Waste incineration,33.852,9.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-160,2024,Poland,Waste incinerator (indicative),Instalacja Termicznego Przekształcania Osadów - ITPO,Gdańsk,Waste incineration,33.6154,9.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-161,2024,Denmark,Waste incinerator (indicative),"furnace4, I/S AffaldPlus, Næstved Affaldsenergi",Næstved,Waste incineration,33.488,9.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-162,2024,Bulgaria,Waste incinerator (indicative),Greenbarn Pestera waste incineration plant - Incinerator 1,Пещера,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-163,2024,France,Waste incinerator (indicative),SYTRADEM MONTEREAU FAULT YONNE (INST A),MONTEREAU FAULT YONNE,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-164,2024,Sweden,Waste incinerator (indicative),AFB,AVESTA,Waste incineration,32.76,9.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-165,2024,France,Biomass combustion plant (LCP),SDCB SAS (INST A),BAGNOLET,Power & heat,31.4346,286 TJ biomass x 110 t/TJ
+2024-166,2024,Italy,Waste incinerator (indicative),AMIU TARANTO,Statte,Waste incineration,30.3212,8.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-167,2024,France,Biomass combustion plant (LCP),VAULX EN VELIN VILLEURBANNE ENERGIES (INST A),VAULX EN VELIN,Power & heat,30.0977,274 TJ biomass x 110 t/TJ
+2024-168,2024,France,Waste incinerator (indicative),VALAUBIA (INST A),LA CHAPELLE ST LUC,Waste incineration,30.03,8.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-169,2024,Belgium,Waste incinerator (indicative),four d'incinération,Virginal-Samme,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-170,2024,France,Waste incinerator (indicative),INOVA OPÉRATIONS (INST A),PITHIVIERS,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-171,2024,Sweden,Waste incinerator (indicative),P7,NYBRO,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-172,2024,Sweden,Waste incinerator (indicative),N1+N2,LANDSKRONA,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-173,2024,Germany,Waste incinerator (indicative),Müllheizkraftwerk,Neustadt in Holstein,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-174,2024,Sweden,Waste incinerator (indicative),BFB KVV Nynäshamn,NYNÄSHAMN,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-175,2024,Portugal,Waste incinerator (indicative),PT0022 WI - Linha 2,Santa Cruz,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-176,2024,Portugal,Waste incinerator (indicative),PT0019 WI - Linha 1,Santa Cruz,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-177,2024,France,Waste incinerator (indicative),SIDEPAQ-BRIEC (UIOM) (INST A),BRIEC,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-178,2024,Sweden,Waste incinerator (indicative),Panna 5,EKSJÖ,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-179,2024,Belgium,Waste incinerator (indicative),MIROM Roeselare - verbrandingsinstallatie,Roeselare,Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-180,2024,Germany,Waste incinerator (indicative),Schlammentwässerungs- und Verbrennungsanlage (SEVA),"Frankfurt am Main, St.",Waste incineration,29.12,8.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-181,2024,France,Biomass combustion plant (LCP),SOC CHAUFFE COMBUST REPAR APPAREIL MECAN (INST A),REIMS,Power & heat,28.7814,262 TJ biomass x 110 t/TJ
+2024-182,2024,France,Waste incinerator (indicative),UIOM CDA DE LA ROCHELLE (SETRAD ONYX) (INST A),LA ROCHELLE,Waste incineration,28.4648,7.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-183,2024,France,Waste incinerator (indicative),VALCOR UIOM (EX SICOM SUD-EST FINISTERE) (INST A),CONCARNEAU,Waste incineration,28.392,7.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-184,2024,Poland,Waste incinerator (indicative),"Zakład Unieszkodliwiania Odpadów ""Gwarków"" OUZ-2 - OUZ-2 KRUGER",Warszawa,Waste incineration,27.4456,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-185,2024,Sweden,Waste incinerator (indicative),Kraftvärmepannan,SALA,Waste incineration,27.3,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-186,2024,France,Waste incinerator (indicative),UIOM DE PASSY (INST A),PASSY,Waste incineration,27.3,7.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-187,2024,Germany,Waste incinerator (indicative),Anlage zum Verbrennen von Sekundärstoffen,Bremen,Waste incineration,26.936,7.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-188,2024,Belgium,Waste incinerator (indicative),Cogénération,Virton,Waste incineration,26.572,7.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-189,2024,Denmark,Waste incinerator (indicative),"furnace1, Svendborg Kraftvarme A/S",Svendborg,Waste incineration,26.208,7.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-190,2024,France,Waste incinerator (indicative),COSYNERGIE53(SMECO) CVED CONSEIL DÉPART (INST A),PONTMAIN,Waste incineration,26.208,7.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-191,2024,Sweden,Waste incinerator (indicative),panna Block 3,SKÖVDE,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-192,2024,France,Waste incinerator (indicative),IDEX ENVIRONNEMENT BRETAGNE(EX SYND) (INST A),TADEN,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-193,2024,Sweden,Waste incinerator (indicative),FP2,LJUNGBY,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-194,2024,France,Waste incinerator (indicative),SMITRED OUEST D''ARMOR - UIOM PLUZUNET (INST A),PLUZUNET,Waste incineration,25.48,7.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-195,2024,Germany,Waste incinerator (indicative),Heizwerk Minden,Minden,Waste incineration,25.116,6.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-196,2024,France,Waste incinerator (indicative),SAVE (EX SAI) CORNILLE (INST A),CORNILLE,Waste incineration,24.388,6.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-197,2024,Germany,Waste incinerator (indicative),Feuerungsanlage,Bodenfelde,Waste incineration,24.024,6.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-198,2024,France,Waste incinerator (indicative),GRAND POITIERS UVE (EX CAP UIOM) (INST A),POITIERS,Waste incineration,24.024,6.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-199,2024,France,Waste incinerator (indicative),SONIRVAL - VALEST (INST A),FOURCHAMBAULT,Waste incineration,23.842,6.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-200,2024,Belgium,Waste incinerator (indicative),Four d'incinération 2,Virginal-Samme,Waste incineration,23.66,6.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-201,2024,France,Waste incinerator (indicative),INCINERATEUR CIE DES EAUX ET DE L''OZONE (INST A),LA SEYNE SUR MER,Waste incineration,23.0412,6.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-202,2024,Denmark,Waste incinerator (indicative),"furnace1, I/S KRAFTVARMEVÆRK THISTED",Thisted,Waste incineration,22.932,6.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-203,2024,Italy,Waste incinerator (indicative),LADURNER SRL,MONTALE,Waste incineration,22.75,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-204,2024,Germany,Waste incinerator (indicative),Abfallmitverbrennungsanlage Heizkraftwerk,Ilmenau,Waste incineration,22.75,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-205,2024,Belgium,Waste incinerator (indicative),Bionerga verbrandingsoven Houthalen - verbrandingsinstallatie,Houthalen-Helchteren,Waste incineration,22.568,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-206,2024,Germany,Waste incinerator (indicative),Beseitigung/Verwertung nicht gef. Abfälle > 3 t/h,Karlsruhe,Waste incineration,22.568,6.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-207,2024,Sweden,Waste incinerator (indicative),HR140,HÄSSLEHOLM,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-208,2024,Sweden,Waste incinerator (indicative),Panna 1,LINKÖPING,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-209,2024,Italy,Waste incinerator (indicative),AISA IMPIANTI SPA,AREZZO,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-210,2024,Denmark,Waste incinerator (indicative),"furnace1, BIOFOS A/S Renseanlæg Avedøre Slamforbrænding",Hvidovre,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-211,2024,Sweden,Waste incinerator (indicative),Avfallspanna,KÖPING,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-212,2024,Sweden,Waste incinerator (indicative),P6,BORLÄNGE,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-213,2024,Sweden,Waste incinerator (indicative),Stegeholmsverket Panna 5,VÄSTERVIK,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-214,2024,Denmark,Waste incinerator (indicative),"furnace1, I/S AffaldPlus, Slagelse Affaldsenergi",Slagelse,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-215,2024,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage Gut Großlappen,München,Waste incineration,21.84,6.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-216,2024,Poland,Waste incinerator (indicative),Zakład w Olszówce - Zakład w Olszówce,Golub-Dobrzyń,Waste incineration,21.476,5.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-217,2024,Denmark,Waste incinerator (indicative),"furnace2, Fjernvarme Horsens A/S",Horsens,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-218,2024,Romania,Waste incinerator (indicative),SC APA NOVA BUCURESTI SA Incinerator namol - Linia B,Glina,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-219,2024,Romania,Waste incinerator (indicative),SC APA NOVA BUCURESTI SA Incinerator namol - Linia A,Glina,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-220,2024,Denmark,Waste incinerator (indicative),"furnace1, Fjernvarme Horsens A/S",Horsens,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-221,2024,Germany,Waste incinerator (indicative),Heizkraftwerk Grubenweg,Braunsbedra,Waste incineration,20.748,5.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-222,2024,France,Waste incinerator (indicative),CABT - SETOM - UIDND (INST A),SETE,Waste incineration,20.384,5.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-223,2024,France,Waste incinerator (indicative),SAINT-ETIENNE METROPOLE - FURANIA (INST A),LA FOUILLOUSE,Waste incineration,20.384,5.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-224,2024,France,Waste incinerator (indicative),KERVAL CENTRE ARMOR EX SMICTOM (UIOM) (INST A),LAMBALLE,Waste incineration,20.384,5.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-225,2024,France,Waste incinerator (indicative),SYTEVOM (UIOM) NOIDANS LE FERROUX (INST A),NOIDANS LE FERROUX,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-226,2024,Sweden,Waste incinerator (indicative),FB1,SANDVIKEN,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-227,2024,Sweden,Waste incinerator (indicative),FB2,SANDVIKEN,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-228,2024,Denmark,Waste incinerator (indicative),"furnace2, Renosyd i/s",Skanderborg,Waste incineration,20.02,5.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-229,2024,France,Waste incinerator (indicative),EAU DU PONANT SPL (INST A),BREST,Waste incineration,19.656,5.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-230,2024,Spain,Biomass combustion plant (LCP),TORRELAVEGA SOLVAY,TORRELAVEGA,Power & heat,19.58,178 TJ biomass x 110 t/TJ
+2024-231,2024,France,Waste incinerator (indicative),SIVOM CANTONS DU PAYS DE BORN - UIOM PON (INST A),PONTENX LES FORGES,Waste incineration,19.4012,5.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-232,2024,France,Waste incinerator (indicative),CORREZE ENERGIES (INST A),ROSIERS D EGLETONS,Waste incineration,19.292,5.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-233,2024,Germany,Waste incinerator (indicative),Kraftwerk Großaitingen,Großaitingen,Waste incineration,19.292,5.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-234,2024,Poland,Waste incinerator (indicative),Grupowa Oczyszczalnia Ścieków Łódzkiej Aglomeracji Miejskiej - Spalarnia ITPO_L1,Łódź,Waste incineration,19.11,5.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-235,2024,Poland,Waste incinerator (indicative),Grupowa Oczyszczalnia Ścieków Łódzkiej Aglomeracji Miejskiej - Spalarnia ITPO_L2,Łódź,Waste incineration,19.11,5.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-236,2024,France,Waste incinerator (indicative),SYBERT UIOM (INST A),BESANCON,Waste incineration,18.4184,5.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-237,2024,France,Waste incinerator (indicative),MO’UVE (EX SUEZ RV ENERGIE (EX NOVERGIE)) (INST A),MONTAUBAN,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-238,2024,France,Waste incinerator (indicative),IDEX ENVIRONNEMENT  (INST A),THONON LES BAINS,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-239,2024,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage Emter,Altenstadt,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-240,2024,France,Waste incinerator (indicative),AQUAPOLE (INST A),FONTANIL CORNILLON,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-241,2024,Denmark,Waste incinerator (indicative),"furnace1, Frederikshavn Affald A/S",Frederikshavn,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-242,2024,Slovenia,Waste incinerator (indicative),sežigalnica Energetika Celje,Celje,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-243,2024,Denmark,Waste incinerator (indicative),"furnace2, Aars Fjernvarme Amba",Aars,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-244,2024,Belgium,Waste incinerator (indicative),DECIDE Marie Curielaan - verbrandingsinstallatie,Oostende,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-245,2024,France,Waste incinerator (indicative),UIOM MARIGNIER - SIVOM RÉGION CLUSES (INST A),MARIGNIER,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-246,2024,France,Waste incinerator (indicative),SYDOM (TRI ET UIOM) (INST A),LONS LE SAUNIER,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-247,2024,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage,Neu-Ulm,Waste incineration,18.2,5.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-248,2024,France,Biomass combustion plant (LCP),ENGIE ENERGIE SERVICES (INST A),COMPIEGNE,Power & heat,17.8477,162 TJ biomass x 110 t/TJ
+2024-249,2024,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage,Niederzier,Waste incineration,17.108,4.7 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-250,2024,Germany,Waste incinerator (indicative),Klärschlammverbrennungsanlage,Wuppertal,Waste incineration,16.744,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-251,2024,Denmark,Waste incinerator (indicative),"furnace1, REFA - Affaldsforbrændingsanlæg",Nykøbing F,Waste incineration,16.744,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-252,2024,Denmark,Waste incinerator (indicative),"furnace2, REFA - Affaldsforbrændingsanlæg",Nykøbing F,Waste incineration,16.744,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-253,2024,Portugal,Waste incinerator (indicative),Central de Valorização Energética,Angra do Heroísmo,Waste incineration,16.6348,4.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-254,2024,Denmark,Waste incinerator (indicative),"furnace2, I/S AffaldPlus, Næstved Affaldsenergi",Næstved,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-255,2024,France,Waste incinerator (indicative),PREVAL HD UIOM (INST A),PONTARLIER,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-256,2024,France,Waste incinerator (indicative),SERTE DE THONON LES BAINS - INCINÉRATEUR (INST A),THONON LES BAINS,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-257,2024,Denmark,Waste incinerator (indicative),"furnace3, I/S AffaldPlus, Næstved Affaldsenergi",Næstved,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-258,2024,Denmark,Waste incinerator (indicative),"furnace1, Renosyd i/s",Skanderborg,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-259,2024,France,Waste incinerator (indicative),SITTOM-MI   (UIOM DE PONTIVY) (INST A),LE SOURN,Waste incineration,16.38,4.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-260,2024,France,Biomass combustion plant (LCP),CONSTELLATION UTILITES SERVICES (INST A),BLAGNAC,Power & heat,16.0495,146 TJ biomass x 110 t/TJ
+2024-261,2024,Denmark,Waste incinerator (indicative),"furnace2, HAMMEL FJERNVARME A M B A",Hammel,Waste incineration,15.652,4.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-262,2024,Spain,Waste incinerator (indicative),INCINERADORA DE GIRONA,Girona,Waste incineration,15.6156,4.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-263,2024,Italy,Waste incinerator (indicative),ECO-MISTRAL SRL,SPILIMBERGO,Waste incineration,15.601,4.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-264,2024,Sweden,Waste incinerator (indicative),Avfallspanna,FINSPÅNG,Waste incineration,15.288,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-265,2024,France,Waste incinerator (indicative),SOGAD - LE PASSAGE (INST A),LE PASSAGE,Waste incineration,15.288,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-266,2024,Italy,Waste incinerator (indicative),Ecowatt Vidardo S.r.l.,CASTIRAGA VIDARDO,Waste incineration,15.2152,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-267,2024,Italy,Waste incinerator (indicative),BIOTER S.R.L.,TERNI,Waste incineration,15.1424,4.2 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-268,2024,Belgium,Waste incinerator (indicative),Cogénération,Clermont,Waste incineration,14.7875,4.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-269,2024,Romania,Waste incinerator (indicative),SC ALVI SERV SRL - WI:,Arad,Waste incineration,14.742,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-270,2024,Sweden,Biomass combustion plant (LCP),HVC-Minnesgärdet,ÖSTERSUND,Power & heat,14.7312,134 TJ biomass x 110 t/TJ
+2024-271,2024,France,Waste incinerator (indicative),SOCIETE DES EAUX DE MELUN (EX CAMVS) (INST A),DAMMARIE LES LYS,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-272,2024,Bulgaria,Waste incinerator (indicative),Lukoil waste incineration plant - Incinerator 1,Бургас,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-273,2024,Bulgaria,Waste incinerator (indicative),Lukoil waste incineration plant - Incinerator 2,Бургас,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-274,2024,Sweden,Waste incinerator (indicative),Stegeholmsverket Panna 3,VÄSTERVIK,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-275,2024,Sweden,Waste incinerator (indicative),CFB-panna,LOMMA,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-276,2024,Sweden,Waste incinerator (indicative),Stegeholmsverket Panna 4,VÄSTERVIK,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-277,2024,France,Waste incinerator (indicative),VALINEA (UIOM MONTBÉLIARD) (INST A),MONTBELIARD,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-278,2024,France,Waste incinerator (indicative),SIRCOB-CARHAIX (UIOM) (INST A),CARHAIX PLOUGUER,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-279,2024,France,Waste incinerator (indicative),SMICTOM SE - UIOM/CVED VITRE -NOVERGIE (INST A),VITRE,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-280,2024,France,Waste incinerator (indicative),REMIVAL (INST A),REIMS,Waste incineration,14.56,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-281,2024,Belgium,Waste incinerator (indicative),Greenpower Oostende - Electrawinds - verbrandingsinstallatie,Oostende,Waste incineration,14.4144,4.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-282,2024,Austria,Waste incinerator (indicative),Wirbelschichtofen,Fürnitz,Waste incineration,14.196,3.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-283,2024,Belgium,Waste incinerator (indicative),Chaudière de cogénération biomasse,Amblève,Waste incineration,13.832,3.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-284,2024,Belgium,Waste incinerator (indicative),Unilin Wielsbeke afvalverbrandingsinstallatie - verbrandingsinstallatie,Wielsbeke,Waste incineration,13.65,3.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-285,2024,France,Waste incinerator (indicative),VEOLIA EAU GINESTOUS INCINÉRATION BOUES (INST A),TOULOUSE,Waste incineration,13.104,3.6 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-286,2024,France,Biomass combustion plant (LCP),IDEX LA DEFENSE (INST A),COURBEVOIE,Power & heat,12.9459,118 TJ biomass x 110 t/TJ
+2024-287,2024,Sweden,Biomass combustion plant (LCP),Draken-hetvattencentral,KALMAR,Power & heat,12.7952,116 TJ biomass x 110 t/TJ
+2024-288,2024,Sweden,Waste incinerator (indicative),Panna 1,BOLLNÄS,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-289,2024,Sweden,Waste incinerator (indicative),Panna 2,BOLLNÄS,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-290,2024,Denmark,Waste incinerator (indicative),"furnace1, Aars Fjernvarme Amba",Aars,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-291,2024,France,Waste incinerator (indicative),UIOM CYCLERGIE (INST A),PAILLE,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-292,2024,Belgium,Waste incinerator (indicative),DeCiDe - verbrandingsinstallatie,Oostende,Waste incineration,12.74,3.5 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-293,2024,Hungary,Waste incinerator (indicative),NHSZ Polgári Erőmű Kft. - 1. gumihulladék energetikai hasznosítás,Polgár,Waste incineration,12.376,3.4 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-294,2024,Germany,Waste incinerator (indicative),TREA I -  EBS-Abfallverbrennungsanlage,"Gießen, Universitätsstadt",Waste incineration,12.012,3.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-295,2024,Poland,Waste incinerator (indicative),STRUGA S.A. - Spalarnia,Jezuicka Struga,Waste incineration,11.284,3.1 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-296,2024,France,Waste incinerator (indicative),AUREADE LA VEUVE (INST A),LA VEUVE,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-297,2024,France,Waste incinerator (indicative),SIAM ST THIBAULT DES VIGNES (INST A),ST THIBAULT DES VIGNES,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-298,2024,France,Waste incinerator (indicative),EDELWEISS (STEP CODAH) (INST A),LE HAVRE,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-299,2024,Sweden,Waste incinerator (indicative),Samförbränningspanna,SÄFFLE,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-300,2024,France,Waste incinerator (indicative),UIOM PLOUHARNEL (INST A),PLOUHARNEL,Waste incineration,10.92,3.0 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-301,2024,Sweden,Biomass combustion plant (LCP),Årsta-Värmeverket,ÅRSTA,Power & heat,10.6601,97 TJ biomass x 110 t/TJ
+2024-302,2024,Germany,Waste incinerator (indicative),TREA II - Heizkraftwerk Am Atzelbusch,"Gießen, Universitätsstadt",Waste incineration,10.4832,2.9 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-303,2024,Belgium,Waste incinerator (indicative),Aquafin Brugge 1 - verbrandingsinstallatie,Brugge,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-304,2024,Italy,Waste incinerator (indicative),Agripower S.p.A.,Cremona,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-305,2024,Sweden,Waste incinerator (indicative),Avfallsförbränning i Mora,MORA,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-306,2024,France,Waste incinerator (indicative),SUEZ RV ENERGIE (EX NOVERGIE) (INST A),Amilly,Waste incineration,10.192,2.8 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-307,2024,Sweden,Biomass combustion plant (LCP),Vilundaverket,UPPLANDS VÄSBY,Power & heat,10.098,92 TJ biomass x 110 t/TJ
+2024-308,2024,Sweden,Biomass combustion plant (LCP),Skogås-Värmeverk,Skogås,Power & heat,9.4325,86 TJ biomass x 110 t/TJ
+2024-309,2024,France,Biomass combustion plant (LCP),ENERLIS (INST A),LES ULIS,Power & heat,9.1259,83 TJ biomass x 110 t/TJ
+2024-310,2024,France,Biomass combustion plant (LCP),KRONENBOURG SUPPLY COMPANY (INST A),OBERNAI,Power & heat,8.7737,80 TJ biomass x 110 t/TJ
+2024-311,2024,Sweden,Biomass combustion plant (LCP),Björksätra-Kraftvärmeverk,SANDVIKEN,Power & heat,8.4986,77 TJ biomass x 110 t/TJ
+2024-312,2024,Denmark,Waste incinerator (indicative),"furnace1, HAMMEL FJERNVARME A M B A",Hammel,Waste incineration,8.372,2.3 t/h x 7000 h x 1 t CO2/t x 52 %
+2024-313,2024,Sweden,Biomass combustion plant (LCP),Säbyverket,JÄRFÄLLA,Power & heat,7.8254,71 TJ biomass x 110 t/TJ
+2024-314,2024,France,Biomass combustion plant (LCP),DS SMITH PAPER KAYSERSBERG (INST A),KAYSERSBERG,Power & heat,5.7751,53 TJ biomass x 110 t/TJ
+2024-315,2024,Sweden,Biomass combustion plant (LCP),LHVC,LUND,Power & heat,5.1238,47 TJ biomass x 110 t/TJ
+2024-316,2024,France,Biomass combustion plant (LCP),CRISTAL UNION (INST A),FONTAINE LE DUN,Power & heat,4.0401,37 TJ biomass x 110 t/TJ
+2024-317,2024,Germany,Biomass combustion plant (LCP),Feuerungsanlage (Kessel 5 121 MW),Jülich,Power & heat,3.9433,36 TJ biomass x 110 t/TJ
+2024-318,2024,Sweden,Biomass combustion plant (LCP),P4,ESLÖV,Power & heat,3.6036,33 TJ biomass x 110 t/TJ
+2024-319,2024,France,Biomass combustion plant (LCP),GRTGAZ (INST A),PITGAM,Power & heat,3.5965,33 TJ biomass x 110 t/TJ
+2024-320,2024,Sweden,Biomass combustion plant (LCP),Kvarnsvedenverket-KVP7,,Power & heat,2.123,19 TJ biomass x 110 t/TJ
+2024-321,2024,Slovenia,Biomass combustion plant (LCP),VIPAP R,Krško,"Pulp, paper & wood",1.9152,17 TJ biomass x 110 t/TJ
+2024-322,2024,Sweden,Biomass combustion plant (LCP),Sundbybergsverket,SUNDBYBERG,Power & heat,1.7754,16 TJ biomass x 110 t/TJ
+2024-323,2024,France,Biomass combustion plant (LCP),CARTONNERIE GONDARDENNES (INST A),WARDRECQUES,Power & heat,1.1047,10 TJ biomass x 110 t/TJ

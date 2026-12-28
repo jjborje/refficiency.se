@@ -1,0 +1,17 @@
+---
+import Mini from './Mini.astro';
+import { fmtDate, langName } from '../site';
+const { items, base, minis = false } = Astro.props;
+---
+<ul class:list={['rows', { plain: !minis }]}>
+  {items.map((e: any) => (
+    <li>
+      {minis && <Mini kind={e.data.mini} />}
+      <div>
+        <h3 lang={e.data.lang}><a href={`/${base}/${e.id}/`}>{e.data.title}</a></h3>
+        <p>{e.data.summary}</p>
+      </div>
+      <div class="when">{fmtDate(e.data.date)}<br />{e.data.lang !== 'en' && `In ${e.data.lang === 'sv' ? 'Swedish' : langName[e.data.lang]}`}{e.data.draft && ' Draft'}</div>
+    </li>
+  ))}
+</ul>

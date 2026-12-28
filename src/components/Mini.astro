@@ -1,0 +1,13 @@
+---
+// Small pictures for the work list, drawn from the same data as the pieces
+import { readFileSync } from 'node:fs';
+const { kind } = Astro.props;
+const load = (p: string) => JSON.parse(readFileSync(`./public/data/${p}.json`, 'utf8'));
+const years = kind === 'bars' ? load('biogenic-co2/yearly').map((r: any) => r.total_Mt) : [];
+---
+{kind && (
+  <svg class="mini" viewBox="0 0 168 96" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    {kind === 'bars' && years.map((v: number, i: number) => <rect x={10 + i * 19} y={86 - v * 0.41} width="14" height={v * 0.41} fill={i === years.length - 1 ? 'var(--c3)' : 'var(--ink)'} />)}
+    {kind === 'ledger' && <><path d="M14 24H78M46 24V80M90 24H154M122 24V80" stroke="var(--ink)" stroke-width="2.5" /><rect x="20" y="32" width="20" height="8" fill="var(--c1)" /><rect x="128" y="32" width="20" height="8" fill="var(--c1)" /><rect x="52" y="46" width="20" height="8" fill="var(--c2)" /><rect x="96" y="46" width="20" height="8" fill="var(--c2)" /><rect x="20" y="60" width="20" height="8" fill="var(--c3)" /><rect x="128" y="60" width="20" height="8" fill="var(--c3)" /></>}
+  </svg>
+)}

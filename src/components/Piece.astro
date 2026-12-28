@@ -1,0 +1,33 @@
+---
+import '../styles/piece.css';
+import co2 from '../pieces/biogenic-co2.html?raw';
+const { id } = Astro.props;
+const dir = (d: string, ids: string[]) => Object.fromEntries(ids.map((i) => [i, `/data/${d}/${i}.json`]));
+const dash: Record<string, { html: string; data: Record<string, string> }> = {
+  'biogenic-co2': { html: co2, data: dir('biogenic-co2', ['yearly', 'category', 'country', 'matrix', 'method', 'facilities', 'addons', 'benchmarks', 'assumptions']) },
+};
+const d = dash[id];
+// Pages with a design of their own, shown in a frame that grows to fit
+const frames: Record<string, string> = {
+  'e-ledger': 'Interactive E-ledger explainer with T-accounts',
+};
+---
+{d && (
+  <div class="wrap piece" data-datasets={JSON.stringify(d.data)}>
+    <script is:inline src="/js/d3.min.js"></script>
+    <script is:inline src="/js/dash.js"></script>
+    <Fragment set:html={d.html} />
+  </div>
+)}
+{frames[id] && (
+  <iframe id="piece-frame" src={`/pieces/${id}/index.html`} title={frames[id]}></iframe>
+  <script is:inline>
+    addEventListener('message', (e) => {
+      const f = document.getElementById('piece-frame');
+      if (e.source === f.contentWindow && e.data && e.data.pieceHeight > 0) f.style.height = Math.min(e.data.pieceHeight, 30000) + 'px';
+    });
+  </script>
+)}
+<style>
+  iframe { display: block; width: 100%; height: 90vh; border: 0 }
+</style>

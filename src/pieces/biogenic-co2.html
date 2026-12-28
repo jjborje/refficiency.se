@@ -1,0 +1,335 @@
+<style>
+.bp-page{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.bp-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.bp-lede{font-size:var(--cds-font-size-body);margin:0;max-width:62em}
+.bp-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0;max-width:62em}
+.bp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.bp-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.bp-k{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.bp-v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.bp-n{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.bp-sec{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.bp-h{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-md)}
+.bp-chart{position:relative;min-height:120px;width:100%}
+.bp-chart svg{display:block;overflow:visible}
+.bp-axis text,.bp-lbl{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans);font-variant-numeric:tabular-nums}
+.bp-name{fill:var(--color-fg);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.bp-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bp-legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--sw);vertical-align:-1px}
+.bp-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm);font-size:var(--cds-font-size-caption);max-width:260px;z-index:2}
+.bp-tip b{color:var(--color-fg)}
+.bp-tbl-wrap{overflow-x:auto}
+.bp-tbl{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.bp-tbl th,.bp-tbl td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.bp-tbl th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.bp-tbl td.num,.bp-tbl th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bp-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0;max-width:62em}
+.bp-details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.bp-details li{margin-bottom:6px}
+.bp-details{font-size:var(--cds-font-size-body);max-width:62em}
+</style>
+<div class="bp-page">
+  <h1 class="bp-title" id="title">Biogenic CO₂ from point sources in the EEA</h1>
+  <p class="bp-lede" id="lede">Industrial and energy point sources in the EEA emitted an estimated <b data-draw="t24" data-source="yearly" data-field="total_Mt" data-where="year=2024">—</b> Mt of biogenic CO₂ in 2024 (parameter range <span data-draw="lo24" data-source="yearly" data-field="low_total_Mt" data-where="year=2024">—</span>–<span data-draw="hi24" data-source="yearly" data-field="high_total_Mt" data-where="year=2024">—</span> Mt). Of that, <span data-draw="rep24" data-source="method" data-field="share_pct" data-where="row_id=2024-Reported split">—</span> % rests on facilities' own reported fossil/biogenic split; the rest is imputed from plant fuel data, waste and sector shares.</p>
+  <p class="bp-sub">EU27 + Iceland, Liechtenstein and Norway. Built from the EEA Industrial Reporting database v16 (Feb 2026): E-PRTR CO₂ releases, large combustion plant (≥50 MWth) fuel input and waste-incinerator capacities. Mixed sources (co-firing, waste, pulp mills, cement) count with their biogenic share only. Landfills are excluded.</p>
+
+  <div class="bp-cards" id="cards">
+    <div class="bp-card" id="card-2024"><span class="bp-k">2024, latest year (<span data-draw="ncf" data-source="yearly" data-field="n_carried" data-where="year=2024">—</span> countries carried forward)</span><span class="bp-v"><span data-draw="c24" data-source="yearly" data-field="total_Mt" data-where="year=2024">—</span> Mt</span><span class="bp-n">range <span data-draw="c24lo" data-source="yearly" data-field="low_total_Mt" data-where="year=2024">—</span>–<span data-draw="c24hi" data-source="yearly" data-field="high_total_Mt" data-where="year=2024">—</span> Mt</span></div>
+    <div class="bp-card" id="card-2022"><span class="bp-k">2022, most complete reporting year</span><span class="bp-v"><span data-draw="c22" data-source="yearly" data-field="total_Mt" data-where="year=2022">—</span> Mt</span><span class="bp-n">range <span data-draw="c22lo" data-source="yearly" data-field="low_total_Mt" data-where="year=2022">—</span>–<span data-draw="c22hi" data-source="yearly" data-field="high_total_Mt" data-where="year=2022">—</span> Mt</span></div>
+    <div class="bp-card" id="card-pulp"><span class="bp-k">Pulp, paper &amp; wood, 2024</span><span class="bp-v"><span data-draw="cpulp" data-source="category" data-field="bio_Mt" data-where="row_id=2024-Pulp, paper %26 wood">—</span> Mt</span><span class="bp-n">largest single sector</span></div>
+    <div class="bp-card" id="card-wte"><span class="bp-k">Waste incineration, 2024</span><span class="bp-v"><span data-draw="cwte" data-source="benchmarks" data-field="this_estimate_Mt" data-where="benchmark=Waste incineration, EEA, 2024">—</span> Mt</span><span class="bp-n">EU ETS monitoring: <span data-draw="cwteb" data-source="benchmarks" data-field="external_Mt" data-where="benchmark=Waste incineration, EEA, 2024">—</span> Mt</span></div>
+  </div>
+
+  <section class="bp-sec" id="by-year">
+    <h2 class="bp-h">Total by year, Mt biogenic CO₂</h2>
+    <div class="bp-legend" id="legend-year"><span style="--sw:var(--bp-c0)">E-PRTR facilities (reported or imputed split)</span><span style="--sw:var(--bp-c1)">Biomass plants without E-PRTR CO₂ data</span><span style="--sw:var(--bp-c2)">Incinerators without CO₂ data (indicative)</span></div>
+    <div class="bp-chart" data-draw="yearly" data-source="yearly" style="min-height:260px"></div>
+    <p class="bp-note">Whiskers show the low–high parameter cases. Countries missing in a year are carried forward from their latest year (Norway from 2017); point at a bar to see which. The 2023–2024 dip partly reflects that.</p>
+  </section>
+
+  <div class="bp-row" id="year-pick"><label class="bp-k" for="bp-year">Year for the breakdowns below</label>
+    <select class="dash-select" id="bp-year" aria-label="Year"><option value="2024">2024</option><option value="2022">2022</option></select></div>
+
+  <section class="bp-sec" id="matrix">
+    <h2 class="bp-h">Sector × country, <span data-draw="yr6">—</span>, Mt biogenic CO₂</h2>
+    <div class="bp-chart" data-draw="matrix" data-source="matrix" style="min-height:420px"></div>
+    <p class="bp-note">Shading follows the square root of each cell, so small sources stay visible. Biomass plants with no CO₂ in E-PRTR count under power &amp; heat, except the energy plants of pulp, paper and wood mills (e.g. Mercer Rosenthal, Sappi Ehingen, Metsä Fibre Kemi), which count under pulp, paper &amp; wood. Waste incineration includes the indicative estimate for incinerators that report no CO₂. Countries marked * use their latest earlier year, split by sector as reported then. Column totals equal the By sector chart.</p>
+  </section>
+
+  <section class="bp-sec" id="by-country">
+    <h2 class="bp-h">By country, <span data-draw="yr1">—</span></h2>
+    <div class="bp-chart" data-draw="country" data-source="country" style="min-height:300px"></div>
+    <p class="bp-note">An asterisk marks a country carried forward from an earlier year.</p>
+  </section>
+
+  <section class="bp-sec" id="by-sector">
+    <h2 class="bp-h">By sector, <span data-draw="yr2">—</span></h2>
+    <div class="bp-legend" id="legend-sector"><span style="--sw:var(--bp-c0)">E-PRTR facilities (reported or imputed split)</span><span style="--sw:var(--bp-c1)">Biomass plants without E-PRTR CO₂ data</span><span style="--sw:var(--bp-c2)">Incinerators without CO₂ data (indicative)</span></div>
+    <div class="bp-chart" data-draw="sector" data-source="category" style="min-height:120px"></div>
+    <p class="bp-note">Same allocation as the sector × country table above. Other is mainly hazardous and other waste treatment, food and chemicals. Point at a bar to see how much comes from countries carried forward.</p>
+  </section>
+
+  <section class="bp-sec" id="by-method">
+    <h2 class="bp-h">How each tonne was estimated, <span data-draw="yr3">—</span></h2>
+    <div class="bp-chart" data-draw="method" data-source="method" style="min-height:200px"></div>
+    <p class="bp-note">Reported split: total CO₂ minus "CO₂ excluding biomass" as reported, systematic in Sweden, Finland, Czechia and Estonia. Plant fuel data: biomass input of linked large combustion plants × 110 t/TJ, also used where a country's reported total turns out to be fossil-only (Denmark, parts of Poland, Ireland, Latvia, Hungary).</p>
+  </section>
+
+  <section class="bp-sec" id="facilities">
+    <h2 class="bp-h">Largest sources, <span data-draw="yr4">—</span></h2>
+    <div class="bp-row"><label class="bp-k" for="bp-ctry">Country</label><select class="dash-select" id="bp-ctry" data-draw="ctry" data-source="facilities" aria-label="Country"></select></div>
+    <div class="bp-tbl-wrap"><table class="bp-tbl" data-source="facilities" data-row-key="row_id" id="fac-table">
+      <thead><tr><th data-field="facility">Facility</th><th data-field="country">Country</th><th data-field="activity">Activity</th><th class="num" data-field="co2_total_kt">CO₂ reported, kt</th><th class="num" data-field="biogenic_kt">Biogenic, kt</th><th data-field="method">How estimated</th></tr></thead>
+      <tbody data-draw="factable"></tbody></table></div>
+    <p class="bp-note">Top 40 facilities. All rows, with coordinates and linked plants: <a href="/data/biogenic-co2/facilities.csv">facilities.csv</a>.</p>
+  </section>
+
+  <section class="bp-sec" id="addons">
+    <h2 class="bp-h">Largest sources outside E-PRTR CO₂ data, <span data-draw="yr5">—</span></h2>
+    <div class="bp-tbl-wrap"><table class="bp-tbl" data-source="addons" data-row-key="row_id" id="addon-table">
+      <thead><tr><th data-field="name">Plant</th><th data-field="country">Country</th><th data-field="kind">Type</th><th class="num" data-field="biogenic_kt">Biogenic, kt</th><th data-field="basis">Basis</th></tr></thead>
+      <tbody data-draw="addtable"></tbody></table></div>
+    <p class="bp-note">Top 15 plants. All rows: <a href="/data/biogenic-co2/addons.csv">addons.csv</a>.</p>
+  </section>
+
+  <section class="bp-sec" id="benchmarks">
+    <h2 class="bp-h">Cross-checks</h2>
+    <div class="bp-tbl-wrap"><table class="bp-tbl" data-source="benchmarks" data-row-key="benchmark" id="bm-table">
+      <thead><tr><th data-field="benchmark">Comparison</th><th class="num" data-field="external_Mt">External, Mt</th><th class="num" data-field="this_estimate_Mt">This estimate, Mt</th><th data-field="note">Note</th></tr></thead>
+      <tbody data-draw="bmtable"></tbody></table></div>
+  </section>
+
+  <section class="bp-sec" id="assumptions">
+    <h2 class="bp-h">Assumptions</h2>
+    <div class="bp-tbl-wrap"><table class="bp-tbl" data-source="assumptions" data-row-key="parameter" id="asm-table">
+      <thead><tr><th data-field="parameter">Parameter</th><th class="num" data-field="central">Central</th><th class="num" data-field="low">Low</th><th class="num" data-field="high">High</th><th data-field="unit">Unit</th><th data-field="basis">Basis</th></tr></thead>
+      <tbody data-draw="asmtable"></tbody></table></div>
+  </section>
+
+  <details class="bp-details" id="method-notes"><summary>Method and caveats</summary>
+    <ul>
+      <li>Scope: E-PRTR facilities reporting CO₂ (threshold 100 kt/yr), plus large combustion plants (≥50 MWth) and municipal waste incinerators that do not appear with CO₂ in E-PRTR. Plants under 50 MWth that stay below 100 kt, biomethane upgrading and ethanol fermentation are not covered.</li>
+      <li>Order of evidence per facility-year: reported split; in countries that report the split for all fossil emitters, a missing split is read as fully biogenic; otherwise plant fuel data (capped at the reported total when that total includes biomass), the facility's own split from another year, a 52 % waste share, or a sector share from reporting facilities (pulp, paper and wood, cement, hazardous waste, food). Power plants without biomass fuel or history count as fossil.</li>
+      <li>Large combustion plants are linked to E-PRTR facilities by nearest location within 2 km, or by city or name within 50 km; plants with biomass that link to nothing are added separately.</li>
+      <li>Reported totals more than 5× a facility's own level in other and neighbouring years, unsupported by fuel data, are treated as reporting errors and replaced by that level (Gren Tartu 2017, Heracles Milaki 2018, Anjou Valorisation 2022); one 15 Mt value for a small French incinerator (2023) is excluded.</li>
+      <li>Coverage gaps: Czechia, Slovakia, Lithuania, Malta and Iceland have no 2023–2024 data, Cyprus none for 2024 and Norway none after 2017; their latest year is carried forward. Some 2024 facilities are also missing, e.g. Metsä Fibre's new Kemi mill.</li>
+      <li>Pulp mills: black liquor is often outside the plant fuel data, so sector shares carry most non-Nordic mills. Pulp sites filed under chemicals (e.g. Lenzing) are underestimated.</li>
+    </ul>
+  </details>
+</div>
+<script>
+(function(){
+  const root = document.querySelector('.bp-page'); if (!root) return;
+  root.style.setProperty('--bp-c0', dash.colors[0]); root.style.setProperty('--bp-c1', dash.colors[1]); root.style.setProperty('--bp-c2', dash.colors[2]);
+  window.bpYear = 2024; window.bpCtry = '';
+  const ys = document.querySelectorAll('#bp-year');
+  ys.forEach(s => s.addEventListener('change', () => { window.bpYear = +s.value; window.bpCtry = ''; ['yr1','yr2','yr3','yr4','yr5','yr6','matrix','country','sector','method','ctry','factable','addtable'].forEach(n => dash.draw(n)); }));
+})();
+const bpF1 = d3.format(',.1f'), bpF0 = d3.format(',.0f');
+function bpEnc(s){ return encodeURIComponent(String(s)); }
+function bpOne(name, id, pick, fmt){
+  dash.draw(name, el => {
+    const d = dash.data(id);
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const r = d.data.find(pick); const v = r ? (typeof fmt === 'function' ? fmt(r) : r) : null;
+    el.textContent = (v === null || v === undefined || v === '' || Number.isNaN(v)) ? '—' : v;
+  });
+}
+const bpY = (y, f) => r => +r.year === y; 
+bpOne('t24','yearly', bpY(2024), r => bpF1(+r.total_Mt));
+bpOne('lo24','yearly', bpY(2024), r => bpF0(+r.low_total_Mt));
+bpOne('hi24','yearly', bpY(2024), r => bpF0(+r.high_total_Mt));
+bpOne('c24','yearly', bpY(2024), r => bpF1(+r.total_Mt));
+bpOne('c24lo','yearly', bpY(2024), r => bpF0(+r.low_total_Mt));
+bpOne('c24hi','yearly', bpY(2024), r => bpF0(+r.high_total_Mt));
+bpOne('ncf','yearly', bpY(2024), r => bpF0(+r.n_carried));
+bpOne('c22','yearly', bpY(2022), r => bpF1(+r.total_Mt));
+bpOne('c22lo','yearly', bpY(2022), r => bpF0(+r.low_total_Mt));
+bpOne('c22hi','yearly', bpY(2022), r => bpF0(+r.high_total_Mt));
+bpOne('rep24','method', r => r.row_id === '2024-Reported split', r => bpF0(+r.share_pct));
+bpOne('cpulp','category', r => r.row_id === '2024-Pulp, paper & wood', r => bpF1(+r.bio_Mt));
+bpOne('cwte','benchmarks', r => r.benchmark === 'Waste incineration, EEA, 2024', r => bpF1(+r.this_estimate_Mt));
+bpOne('cwteb','benchmarks', r => r.benchmark === 'Waste incineration, EEA, 2024', r => bpF1(+r.external_Mt));
+['yr1','yr2','yr3','yr4','yr5','yr6'].forEach(n => dash.draw(n, el => { el.textContent = String(window.bpYear || 2024); }));
+
+function bpTip(el){ let t = el.querySelector(':scope > .bp-tip'); if (!t) { t = document.createElement('div'); t.className = 'bp-tip'; t.hidden = true; el.appendChild(t); } return t; }
+function bpShow(el, tip, ev, html){ tip.replaceChildren(...html); tip.hidden = false; const b = el.getBoundingClientRect(); let x = ev.clientX - b.left + 12, y = ev.clientY - b.top + 12; const w = tip.offsetWidth; if (x + w > b.width) x = Math.max(0, ev.clientX - b.left - w - 12); tip.style.left = x + 'px'; tip.style.top = y + 'px'; }
+function bpLine(label, value){ const d = document.createElement('div'); const b = document.createElement('b'); b.textContent = value; d.append(label + ': ', b); return d; }
+function bpFail(el, d, what){ el.replaceChildren(); const p = document.createElement('p'); p.className = 'bp-note'; p.textContent = d.status === 'error' ? ('Could not load ' + what + '.') : '—'; el.appendChild(p); }
+
+dash.draw('yearly', el => {
+  const d = dash.data('yearly'); if (d.status !== 'ok') return bpFail(el, d, 'the yearly totals');
+  el.replaceChildren();
+  const data = d.data.map(r => ({year:+r.year, a:+r.facility_Mt, b:+r.plants_not_linked_Mt, c:+r.incinerators_indicative_Mt, t:+r.total_Mt, lo:+r.low_total_Mt, hi:+r.high_total_Mt, cf:r.countries_carried_forward})).sort((p,q)=>p.year-q.year);
+  const W = Math.max(300, el.clientWidth || 600), H = 260, m = {t:20, r:6, b:22, l:34};
+  const x = d3.scaleBand().domain(data.map(r=>r.year)).range([m.l, W-m.r]).padding(0.28);
+  const y = d3.scaleLinear().domain([0, d3.max(data, r=>r.hi)*1.1]).nice().range([H-m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('width','100%').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label','Biogenic CO2 from point sources in the EEA by year, 2017 to 2024, stacked by source, with low to high range');
+  svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v)).style('stroke','var(--cds-chart-grid)');
+  const ya = svg.append('g').attr('class','bp-axis').attr('transform',`translate(${m.l-4},0)`).call(d3.axisLeft(y).ticks(4).tickSize(0)); ya.select('.domain').remove();
+  const xa = svg.append('g').attr('class','bp-axis').attr('transform',`translate(0,${H-m.b+4})`).call(d3.axisBottom(x).tickSize(0).tickFormat(v => W < 420 ? "'" + String(v).slice(2) : String(v))); xa.select('.domain').remove();
+  const cols = [dash.colors[0], dash.colors[1], dash.colors[2]];
+  const st = d3.stack().keys(['a','b','c'])(data);
+  svg.append('g').selectAll('g').data(st).join('g').style('fill',(s,i)=>cols[i]).selectAll('rect').data(s=>s).join('rect').attr('x',p=>x(p.data.year)).attr('width',x.bandwidth()).attr('y',p=>y(p[1])).attr('height',p=>Math.max(0,y(p[0])-y(p[1])));
+  const cx = r => x(r.year)+x.bandwidth()/2, cap = Math.min(8, x.bandwidth()/3);
+  const wg = svg.append('g').style('stroke','var(--color-fg-muted)').style('stroke-width',1);
+  wg.selectAll('line.v').data(data).join('line').attr('class','v').attr('x1',cx).attr('x2',cx).attr('y1',r=>y(r.lo)).attr('y2',r=>y(r.hi));
+  wg.selectAll('line.h').data(data.flatMap(r=>[{x:cx(r),y:y(r.lo)},{x:cx(r),y:y(r.hi)}])).join('line').attr('class','h').attr('x1',p=>p.x-cap).attr('x2',p=>p.x+cap).attr('y1',p=>p.y).attr('y2',p=>p.y);
+  svg.append('g').selectAll('text').data(data).join('text').attr('class','bp-lbl').attr('x',cx).attr('y',r=>y(r.hi)-5).attr('text-anchor','middle').text(r=>bpF0(r.t));
+  const tip = bpTip(el);
+  svg.append('g').selectAll('rect').data(data).join('rect').attr('x',r=>x(r.year)-x.step()*x.paddingInner()/2).attr('width',x.step()).attr('y',m.t).attr('height',H-m.t-m.b).style('fill','transparent')
+    .on('pointermove', (ev,r) => bpShow(el, tip, ev, [bpLine(String(r.year)+' total', bpF1(r.t)+' Mt'), bpLine('E-PRTR facilities', bpF1(r.a)), bpLine('Biomass plants without CO₂ data', bpF1(r.b)), bpLine('Incinerators (indicative)', bpF1(r.c)), bpLine('Range', bpF0(r.lo)+'–'+bpF0(r.hi)), bpLine('Carried forward', r.cf)]))
+    .on('pointerleave', () => { tip.hidden = true; });
+});
+
+function bpHBars(el, rows, opts){
+  el.replaceChildren();
+  const W = Math.max(300, el.clientWidth || 600), rowH = 22, H = rows.length*rowH + 8;
+  const svg = d3.select(el).append('svg').attr('width','100%').attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label', opts.aria);
+  const probe = svg.append('g'); let lw = 0;
+  rows.forEach(r => { const t = probe.append('text').attr('class','bp-name').text(r.label); lw = Math.max(lw, t.node().getComputedTextLength()); });
+  probe.remove(); lw = Math.min(lw, W*0.45);
+  let vw = 0; const vp = svg.append('g'); rows.forEach(r => { const t = vp.append('text').attr('class','bp-lbl').text(r.valText); vw = Math.max(vw, t.node().getComputedTextLength()); }); vp.remove();
+  const x0 = lw + 8, x1 = W - vw - 8;
+  const x = d3.scaleLinear().domain([0, d3.max(rows, r=>r.total) || 1]).range([x0, x1]);
+  const g = svg.append('g');
+  rows.forEach((r,i) => {
+    const yy = 4 + i*rowH;
+    g.append('text').attr('class','bp-name').attr('x', lw).attr('y', yy+rowH/2).attr('dy','0.35em').attr('text-anchor','end').text(r.label.length > 40 ? r.label.slice(0,38)+'…' : r.label);
+    let acc = 0; r.parts.forEach((p,k) => { g.append('rect').attr('x', x(acc)).attr('y', yy+3).attr('width', Math.max(0, x(acc+p)-x(acc))).attr('height', rowH-6).style('fill', opts.colors[k]); acc += p; });
+    g.append('text').attr('class','bp-lbl').attr('x', x(r.total)+4).attr('y', yy+rowH/2).attr('dy','0.35em').text(r.valText);
+  });
+  const tip = bpTip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x',0).attr('width',W).attr('y',(r,i)=>4+i*rowH).attr('height',rowH).style('fill','transparent')
+    .on('pointermove', (ev,r) => bpShow(el, tip, ev, r.tip())).on('pointerleave', () => { tip.hidden = true; });
+}
+
+dash.draw('country', el => {
+  const d = dash.data('country'); if (d.status !== 'ok') return bpFail(el, d, 'the country breakdown');
+  const yr = window.bpYear || 2024;
+  const rows = d.data.filter(r => +r.year === yr && +r.total_Mt > 0.005).sort((p,q)=> +q.total_Mt - +p.total_Mt).map(r => ({
+    label: r.country + (+r.source_year !== yr ? ' *' : ''), total: +r.total_Mt, valText: bpF1(+r.total_Mt),
+    parts: [+r.facility_Mt, +r.plants_not_linked_Mt, +r.incinerators_indicative_Mt],
+    tip: () => [bpLine(r.country, bpF1(+r.total_Mt)+' Mt'), bpLine('E-PRTR facilities', bpF1(+r.facility_Mt)), bpLine('Biomass plants without CO₂ data', bpF1(+r.plants_not_linked_Mt)), bpLine('Incinerators (indicative)', bpF1(+r.incinerators_indicative_Mt)), bpLine('E-PRTR CO₂, all', bpF1(+r.eprtr_co2_Mt)+' Mt'), bpLine('Data year', String(r.source_year))]
+  }));
+  bpHBars(el, rows, {colors:[dash.colors[0], dash.colors[1], dash.colors[2]], aria:'Biogenic CO2 by country in '+yr+', Mt'});
+});
+
+dash.draw('sector', el => {
+  const d = dash.data('category'); if (d.status !== 'ok') return bpFail(el, d, 'the sector breakdown');
+  const yr = window.bpYear || 2024;
+  const rows = d.data.filter(r => +r.year === yr && +r.bio_Mt > 0.005).sort((p,q)=> +q.bio_Mt - +p.bio_Mt).map(r => ({
+    label: r.sector, total: +r.bio_Mt, valText: bpF1(+r.bio_Mt)+' ('+bpF0(+r.share_pct)+' %)',
+    parts: [+r.facility_Mt, +r.plants_not_linked_Mt, +r.incinerators_indicative_Mt],
+    tip: () => { const L = [bpLine(r.sector, bpF1(+r.bio_Mt)+' Mt'), bpLine('Share of total', bpF1(+r.share_pct)+' %'), bpLine('E-PRTR facilities', bpF1(+r.facility_Mt))];
+      if (+r.plants_not_linked_Mt > 0.0005) L.push(bpLine('Biomass plants without CO₂ data', bpF1(+r.plants_not_linked_Mt)));
+      if (+r.incinerators_indicative_Mt > 0.0005) L.push(bpLine('Incinerators (indicative)', bpF1(+r.incinerators_indicative_Mt)));
+      if (+r.carried_forward_Mt > 0.0005) L.push(bpLine('Of which countries carried forward', bpF1(+r.carried_forward_Mt)));
+      return L; }
+  }));
+  bpHBars(el, rows, {colors:[dash.colors[0], dash.colors[1], dash.colors[2]], aria:'Biogenic CO2 by sector in '+yr+', Mt, stacked by source'});
+});
+
+dash.draw('method', el => {
+  const d = dash.data('method'); if (d.status !== 'ok') return bpFail(el, d, 'the method breakdown');
+  const yr = window.bpYear || 2024;
+  const rows = d.data.filter(r => +r.year === yr && +r.bio_Mt > 0.005).sort((p,q)=> +q.bio_Mt - +p.bio_Mt).map(r => ({
+    label: r.method, total: +r.bio_Mt, valText: bpF1(+r.bio_Mt)+' ('+bpF0(+r.share_pct)+' %)', parts: [+r.bio_Mt],
+    tip: () => [bpLine(r.method, bpF1(+r.bio_Mt)+' Mt'), bpLine('Share of total', bpF1(+r.share_pct)+' %')]
+  }));
+  bpHBars(el, rows, {colors:[dash.colors[0]], aria:'Biogenic CO2 by estimation method in '+yr+', Mt'});
+});
+
+dash.draw('ctry', sel => {
+  const d = dash.data('facilities'); const yr = window.bpYear || 2024;
+  const cs = d.status === 'ok' ? Array.from(new Set(d.data.filter(r => +r.year === yr).map(r => r.country))).sort() : [];
+  sel.replaceChildren(new Option('All countries', ''), ...cs.map(c => new Option(c, c)));
+  sel.value = window.bpCtry || '';
+  sel.onchange = () => { window.bpCtry = sel.value; dash.draw('factable'); };
+});
+
+function bpCell(tr, text, cls){ const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = text; tr.appendChild(td); }
+function bpEmpty(tb, d, n, what){ tb.replaceChildren(); const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = n; td.className = 'bp-note'; td.textContent = d.status === 'error' ? 'Could not load ' + what + '.' : '—'; tr.appendChild(td); tb.appendChild(tr); }
+
+dash.draw('factable', tb => {
+  const d = dash.data('facilities'); if (d.status !== 'ok') return bpEmpty(tb, d, 6, 'the facilities');
+  const yr = window.bpYear || 2024, c = window.bpCtry || '';
+  const rows = d.data.filter(r => +r.year === yr && (!c || r.country === c)).sort((p,q)=> +q.biogenic_kt - +p.biogenic_kt).slice(0, 40);
+  tb.replaceChildren(...rows.map(r => { const tr = document.createElement('tr'); tr.dataset.key = bpEnc(r.row_id);
+    bpCell(tr, r.facility); bpCell(tr, r.country); bpCell(tr, r.activity ?? '—'); bpCell(tr, r.co2_total_kt == null ? '—' : bpF0(+r.co2_total_kt), 'num'); bpCell(tr, bpF0(+r.biogenic_kt), 'num'); bpCell(tr, r.method); return tr; }));
+});
+
+dash.draw('addtable', tb => {
+  const d = dash.data('addons'); if (d.status !== 'ok') return bpEmpty(tb, d, 5, 'these plants');
+  const yr = window.bpYear || 2024;
+  const rows = d.data.filter(r => +r.year === yr).sort((p,q)=> +q.biogenic_kt - +p.biogenic_kt).slice(0, 15);
+  tb.replaceChildren(...rows.map(r => { const tr = document.createElement('tr'); tr.dataset.key = bpEnc(r.row_id);
+    bpCell(tr, r.name ?? '—'); bpCell(tr, r.country); bpCell(tr, r.kind); bpCell(tr, bpF0(+r.biogenic_kt), 'num'); bpCell(tr, r.basis); return tr; }));
+});
+
+dash.draw('bmtable', tb => {
+  const d = dash.data('benchmarks'); if (d.status !== 'ok') return bpEmpty(tb, d, 4, 'the cross-checks');
+  tb.replaceChildren(...d.data.map(r => { const tr = document.createElement('tr'); tr.dataset.key = bpEnc(r.benchmark);
+    bpCell(tr, r.benchmark); bpCell(tr, bpF1(+r.external_Mt), 'num'); bpCell(tr, bpF1(+r.this_estimate_Mt), 'num'); bpCell(tr, r.note); return tr; }));
+});
+
+dash.draw('asmtable', tb => {
+  const d = dash.data('assumptions'); if (d.status !== 'ok') return bpEmpty(tb, d, 6, 'the assumptions');
+  const f = v => v == null ? '—' : (Math.abs(+v) >= 100 ? bpF0(+v) : d3.format(',.4~r')(+v));
+  tb.replaceChildren(...d.data.map(r => { const tr = document.createElement('tr'); tr.dataset.key = bpEnc(r.parameter);
+    bpCell(tr, r.parameter); bpCell(tr, f(r.central), 'num'); bpCell(tr, f(r.low), 'num'); bpCell(tr, f(r.high), 'num'); bpCell(tr, r.unit); bpCell(tr, r.basis); return tr; }));
+});
+
+dash.draw('matrix', el => {
+  const d = dash.data('matrix'); if (d.status !== 'ok') return bpFail(el, d, 'the sector-by-country matrix');
+  el.replaceChildren();
+  const yr = window.bpYear || 2024;
+  const S = ['Pulp, paper & wood','Power & heat','Waste incineration','Cement & lime','Other','Total'];
+  const H2 = [['Pulp, paper','& wood'],['Power &','heat'],['Waste','incin.'],['Cement','& lime'],['Other',''],['Total','']];
+  const rows = d.data.filter(r => +r.year === yr);
+  const cell = new Map(rows.map(r => [r.country + '|' + r.sector, r]));
+  const tot = c => +(cell.get(c + '|Total') || {}).bio_Mt || 0;
+  const cs = Array.from(new Set(rows.filter(r => r.country !== 'EEA').map(r => r.country))).filter(c => tot(c) > 0.0005).sort((a,b) => tot(b) - tot(a));
+  cs.push('EEA');
+  const label = c => c === 'EEA' ? 'EEA total' : c + (+((cell.get(c + '|Total') || {}).source_year) !== yr ? ' *' : '');
+  const W = Math.max(320, el.clientWidth || 600), rowH = 22, headH = 34;
+  const svg = d3.select(el).append('svg').attr('width','100%').attr('role','img').attr('aria-label','Biogenic CO2 in ' + yr + ' by country and sector, Mt, shaded by size');
+  const probe = svg.append('g'); let lw = 0;
+  cs.forEach(c => { const t = probe.append('text').attr('class','bp-name').text(label(c)); lw = Math.max(lw, t.node().getComputedTextLength()); });
+  probe.remove();
+  const cw = Math.max(40, (W - lw - 10) / S.length), x0 = lw + 10, H = headH + cs.length * rowH + 6;
+  svg.attr('viewBox', `0 0 ${Math.max(W, x0 + cw * S.length)} ${H}`);
+  const vmax = d3.max(rows.filter(r => r.country !== 'EEA' && r.sector !== 'Total'), r => +r.bio_Mt) || 1;
+  const fmt = v => v === 0 ? '–' : v < 0.05 ? '<0.1' : v < 10 ? d3.format('.1f')(v) : d3.format('.0f')(v);
+  const hg = svg.append('g');
+  H2.forEach((h, j) => { const t = hg.append('text').attr('class','bp-lbl').attr('x', x0 + j * cw + cw / 2).attr('y', 12).attr('text-anchor','middle');
+    t.append('tspan').attr('x', x0 + j * cw + cw / 2).attr('dy', 0).text(h[0]); if (h[1]) t.append('tspan').attr('x', x0 + j * cw + cw / 2).attr('dy', '1.1em').text(h[1]); });
+  const tip = bpTip(el);
+  const g = svg.append('g');
+  cs.forEach((c, i) => {
+    const yy = headH + i * rowH, isE = c === 'EEA';
+    if (isE) g.append('line').attr('x1', 0).attr('x2', x0 + cw * S.length).attr('y1', yy).attr('y2', yy).style('stroke','var(--color-border-line)');
+    g.append('text').attr('class','bp-name').attr('x', lw).attr('y', yy + rowH / 2).attr('dy','0.35em').attr('text-anchor','end').style('font-weight', isE ? 600 : null).text(label(c));
+    S.forEach((s, j) => {
+      const r = cell.get(c + '|' + s) || {bio_Mt: 0, addon_Mt: 0};
+      const v = +r.bio_Mt || 0, sum = isE || s === 'Total';
+      const a = sum ? 0 : (v > 0 ? 0.1 + 0.9 * Math.sqrt(v / vmax) : 0);
+      const gx = x0 + j * cw;
+      const rect = g.append('rect').attr('x', gx + 1).attr('y', yy + 1).attr('width', cw - 2).attr('height', rowH - 2).attr('rx', 2)
+        .style('fill', sum ? 'var(--color-panel)' : dash.colors[0]).style('fill-opacity', sum ? 1 : a);
+      g.append('text').attr('x', gx + cw / 2).attr('y', yy + rowH / 2).attr('dy','0.35em').attr('text-anchor','middle')
+        .style('font-size','var(--cds-font-size-caption)').style('font-family','var(--font-anthropic-sans)').style('font-variant-numeric','tabular-nums')
+        .style('font-weight', sum ? 600 : null).style('fill', !sum && a > 0.55 ? 'var(--color-bg)' : 'var(--color-fg)').style('pointer-events','none').text(fmt(v));
+      rect.on('pointermove', ev => {
+        const L = [bpLine(c === 'EEA' ? 'EEA' : c, s), bpLine('Biogenic CO₂', d3.format(',.2f')(v) + ' Mt')];
+        if (s !== 'Total' && r.share_of_country_pct != null) L.push(bpLine('Share of ' + (c === 'EEA' ? 'EEA' : c) + ' total', d3.format('.0f')(+r.share_of_country_pct) + ' %'));
+        if (c !== 'EEA' && r.share_of_sector_pct != null) L.push(bpLine('Share of EEA ' + (s === 'Total' ? 'total' : s.toLowerCase()), d3.format('.1f')(+r.share_of_sector_pct) + ' %'));
+        if (+r.addon_Mt > 0.0005) L.push(bpLine('Of which plants without E-PRTR CO₂', d3.format(',.2f')(+r.addon_Mt) + ' Mt'));
+        if (c !== 'EEA' && +r.source_year !== yr) L.push(bpLine('Data year', String(r.source_year)));
+        bpShow(el, tip, ev, L);
+      }).on('pointerleave', () => { tip.hidden = true; });
+    });
+  });
+});
+</script>

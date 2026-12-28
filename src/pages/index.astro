@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Rows from '../components/Rows.astro';
+import { allInsights, allPosts } from '../list';
+import { site } from '../site';
+const insights = await allInsights();
+const posts = (await allPosts()).slice(0, 5);
+---
+<Base field>
+  <section class="on-field hero">
+    <div class="wrap">
+      <h1>I’m {site.name}. {site.intro}</h1>
+    </div>
+  </section>
+  <div class="wrap">
+    <h2>{site.insightsHeading}</h2>
+    <Rows items={insights} base="insights" minis />
+    {posts.length > 0 && <><h2>Blog</h2><Rows items={posts} base="blog" /></>}
+  </div>
+</Base>
+<style>
+  .hero { padding: 36px 0 52px }
+  .hero h1 { font-size: clamp(25px, 3.1vw, 38px); line-height: 1.25; font-weight: 600; max-width: 38ch; text-wrap: pretty }
+</style>

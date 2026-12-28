@@ -1,0 +1,28 @@
+/* Maps the names used by Claude dashboards to this site's look */
+.piece {
+  --font-anthropic-sans: var(--sans); --font-anthropic-serif: var(--sans);
+  --color-fg: var(--ink); --color-fg-muted: var(--soft); --color-panel: var(--panel); --color-bg: var(--bg);
+  --color-border-line: var(--line); --color-bad: #c8102e;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-lg: 28px; --cds-gap-xl: 48px;
+  --cds-pad-sm: 10px; --cds-pad-lg: 18px; --cds-radius: 0;
+  --cds-font-size-title: 34px; --cds-font-size-heading: 24px; --cds-font-size-body: 18px; --cds-font-size-caption: 15px;
+  --cds-font-weight-medium: 600;
+  --cds-chart-grid: var(--line); --cds-chart-axis: var(--soft); --cds-chart-muted: var(--muted-mark); --cds-chart-reference: var(--soft);
+  --cds-text-secondary: var(--soft); --cds-surface-popover: var(--bg); --cds-border: var(--ink); --cds-shadow-popover: none;
+}
+.piece h1 { font-weight: 700 !important; font-size: clamp(32px, 5vw, 50px) !important; line-height: 1.1; max-width: 21ch; margin-bottom: 20px !important }
+.piece h2 { font-weight: 700 !important; line-height: 1.15 }
+.piece .bp-page { gap: 44px }
+.piece .bp-page > .bp-lede, .piece .bp-page > .bp-sub { margin-top: -24px }
+.piece .bc { max-width: none }
+.piece .bp-v, .piece .bc-big { font-weight: 700 }
+.piece .bp-lede, .piece .bc-lede, .piece .bc-two p, .piece .bc details li, .piece .bp-details li { font-family: var(--serif) }
+.piece select { font-size: 16px; min-height: 44px; padding: 6px 12px; border: 2px solid var(--ink); background: var(--bg); color: var(--ink) }
+.piece summary { min-height: 44px; display: flex; align-items: center }
+.piece .bc-tablewrap { border-width: 2px 0 1px !important }
+@media (max-width: 640px) {
+  .piece #fac-table, .piece #addon-table, .piece #asm-table { min-width: 720px }
+  .piece #bm-table { min-width: 560px }
+}
+.piece .bp-lede { max-width: 66ch }
+.piece .bc .bc-big { font-weight: 700 }

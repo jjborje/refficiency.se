@@ -1,0 +1,11 @@
+[
+{"parameter":"Biomass factor for plant fuel data","central":110,"low":100,"high":112,"unit":"t CO2/TJ","basis":"Median implied factor 107-111 t/TJ at SE, FI, EE, CZ plants that report both totals; IPCC wood default 112"},
+{"parameter":"Liquor factor, pulp mills (other solid fuels)","central":95.3,"low":95.3,"high":95.3,"unit":"t CO2/TJ","basis":"IPCC 2006 default for black/sulphite liquor"},
+{"parameter":"Biogenic share of waste-incineration CO2","central":52,"low":45,"high":58,"unit":"%","basis":"E-PRTR 5(b) plants reporting a split 2018-24: 52.2 %; EU ETS MWI monitoring 2024: 53 %"},
+{"parameter":"Sector share: pulp mills 6(a)","central":96,"low":77,"high":96,"unit":"%","basis":"Weighted share at reporting facilities 2018-24 (low case x 0.8)"},
+{"parameter":"Sector share: paper & wood products 6(b), outside Nordics","central":60.7,"low":48.5,"high":60.7,"unit":"%","basis":"Weighted share at reporting facilities outside SE/FI/NO/DK 2018-24"},
+{"parameter":"Sector share: cement clinker 3(c)(i)","central":7.7,"low":6.2,"high":7.7,"unit":"%","basis":"Weighted share at reporting facilities 2018-24"},
+{"parameter":"Sector share: hazardous waste 5(a)","central":39.5,"low":31.6,"high":39.5,"unit":"%","basis":"Weighted share at reporting facilities 2018-24"},
+{"parameter":"Incinerator operating hours (no CO2 reported)","central":7000,"low":5000,"high":7500,"unit":"h/yr","basis":"Times nominal capacity, 1 t CO2 per t waste; reporting plants show a median near 1.0 t CO2 per t at 7000 h"},
+{"parameter":"Plant-to-facility link radius","central":2,"low":2,"high":2,"unit":"km","basis":"Nearest E-PRTR facility; else same city or name within 50 km"}
+]

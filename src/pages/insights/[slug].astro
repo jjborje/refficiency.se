@@ -1,0 +1,24 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Piece from '../../components/Piece.astro';
+import { allInsights } from '../../list';
+import { fmtDate } from '../../site';
+export const getStaticPaths = async () => (await allInsights()).map((e) => ({ params: { slug: e.id }, props: { e } }));
+const { e } = Astro.props;
+const { title, summary, date, updated, lang, piece } = e.data;
+const { Content } = await render(e);
+// This one brings its own title
+const ownTitle = piece === 'biogenic-co2';
+---
+<Base title={title} description={summary} lang={lang} type="article">
+  <article>
+    <div class="wrap head">
+      {!ownTitle && <h1>{title}</h1>}
+      {!ownTitle && piece && <p lang="en">{summary}</p>}
+      <p class="when" style={ownTitle ? 'margin:0 0 -16px' : undefined}><time datetime={date.toISOString().slice(0, 10)}>{fmtDate(date, lang)}</time>{updated && (lang === 'sv' ? `, uppdaterad ${fmtDate(updated, lang)}` : `, updated ${fmtDate(updated, lang)}`)}</p>
+    </div>
+    {piece && <Piece id={piece} />}
+    <div class="wrap"><div class="prose"><Content /></div></div>
+  </article>
+</Base>

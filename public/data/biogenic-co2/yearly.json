@@ -1,0 +1,10 @@
+[
+{"year":2017,"facility_Mt":154.6401,"plants_not_linked_Mt":8.2271,"incinerators_indicative_Mt":10.9129,"total_Mt":173.78,"low_total_Mt":160.6016,"high_total_Mt":178.2382,"countries_carried_forward":"none","n_carried":0},
+{"year":2018,"facility_Mt":144.9634,"plants_not_linked_Mt":8.5402,"incinerators_indicative_Mt":10.2496,"total_Mt":163.7532,"low_total_Mt":151.0428,"high_total_Mt":168.2011,"countries_carried_forward":"Malta (2017), Norway (2017)","n_carried":2},
+{"year":2019,"facility_Mt":152.3697,"plants_not_linked_Mt":11.4807,"incinerators_indicative_Mt":11.9771,"total_Mt":175.8276,"low_total_Mt":161.6204,"high_total_Mt":180.7245,"countries_carried_forward":"Norway (2017)","n_carried":1},
+{"year":2020,"facility_Mt":153.5592,"plants_not_linked_Mt":7.8408,"incinerators_indicative_Mt":12.0555,"total_Mt":173.4555,"low_total_Mt":159.435,"high_total_Mt":178.502,"countries_carried_forward":"Norway (2017)","n_carried":1},
+{"year":2021,"facility_Mt":161.1932,"plants_not_linked_Mt":8.2975,"incinerators_indicative_Mt":12.3819,"total_Mt":181.8726,"low_total_Mt":167.8828,"high_total_Mt":186.9752,"countries_carried_forward":"Norway (2017)","n_carried":1},
+{"year":2022,"facility_Mt":156.8433,"plants_not_linked_Mt":7.8009,"incinerators_indicative_Mt":11.9848,"total_Mt":176.629,"low_total_Mt":163.1243,"high_total_Mt":181.619,"countries_carried_forward":"Norway (2017)","n_carried":1},
+{"year":2023,"facility_Mt":149.0429,"plants_not_linked_Mt":7.4921,"incinerators_indicative_Mt":12.413,"total_Mt":168.948,"low_total_Mt":156.6545,"high_total_Mt":174.0294,"countries_carried_forward":"Czechia (2022), Iceland (2022), Lithuania (2022), Malta (2022), Norway (2017), Slovakia (2022)","n_carried":6},
+{"year":2024,"facility_Mt":148.0081,"plants_not_linked_Mt":7.9356,"incinerators_indicative_Mt":12.0961,"total_Mt":168.0398,"low_total_Mt":155.1936,"high_total_Mt":172.9376,"countries_carried_forward":"Cyprus (2023), Czechia (2022), Iceland (2022), Lithuania (2022), Malta (2022), Norway (2017), Slovakia (2022)","n_carried":7}
+]

@@ -1,0 +1,4 @@
+[
+{"benchmark":"Waste incineration, EEA, 2024","external_Mt":45.6,"this_estimate_Mt":43.9,"note":"EU ETS monitoring of municipal waste incineration (>20 MW): 85 Mt CO2, 53 % biogenic (Commission data via CEWEP). This estimate: waste incineration as in the sector chart (E-PRTR waste plants, incinerators not reporting CO2, countries carried forward)."},
+{"benchmark":"Sweden, 2024","external_Mt":47.0,"this_estimate_Mt":33.6,"note":"Naturvårdsverket: biogenic CO2 from all biomass combustion in Sweden, including households and transport. This estimate: point sources only."}
+]

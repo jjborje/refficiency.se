@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+---
+<Base title="About" description={`About ${site.title} and who makes it.`}>
+  <div class="wrap">
+    <div class="head"><h1>About</h1></div>
+    <div class="prose">
+      <p>I’m {site.name}. {site.intro}</p>
+      <h2>How the work here is made</h2>
+      <p>I build the models, dashboards and charts with Claude, Anthropic’s AI model. Every piece names its sources and its limits, so you can check it yourself.</p>
+      <h2>Contact</h2>
+      <p>{site.email && <><a href={`mailto:${site.email}`}>{site.email}</a><br /></>}<a href={site.github}>{site.github.replace('https://', '')}</a></p>
+      <h2>Privacy</h2>
+      <p>This site sets no cookies, has no analytics and loads nothing from other companies’ servers. It is hosted on GitHub Pages, and GitHub logs visitors’ IP addresses for security.</p>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://refficiency.se/sitemap-index.xml
