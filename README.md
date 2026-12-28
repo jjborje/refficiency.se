@@ -1,13 +1,15 @@
-# refficiency.se
+# Zibaldone
 
-A static site built with [Astro](https://astro.build). Every push to `main` publishes it.
+The site at https://refficiency.se/zibaldone/, built with [Astro](https://astro.build). Every push to `main` publishes it.
+
+The folder name is set in `astro.config.mjs`. `scripts/root.mjs` makes what lies outside it: https://refficiency.se/ and the first addresses, from before the move, forward to the new ones.
 
 ## Write a blog post
 
 In the browser, with nothing installed:
 
 1. On GitHub, open the folder `src/content/blog` and choose Add file, Create new file.
-2. Name it, for example, `my-post.md`. The name becomes the address: `/blog/my-post/`.
+2. Name it, for example, `my-post.md`. The name becomes the address: `/zibaldone/blog/my-post/`.
 3. Paste this at the top, fill it in, and write the text below it in Markdown:
 
    ```
@@ -44,7 +46,7 @@ Same as a post, but in `src/content/insights/`. To show something interactive ma
 - **A self-contained HTML page:** put it in `public/pieces/<id>/index.html`, add `<id>` to the list in `src/content.config.ts` and to `frames` in `src/components/Piece.astro`, then set `piece: <id>` in the Markdown file. Copy the last `<script>` in `public/pieces/e-ledger/index.html` so the frame grows to fit.
 - **A Claude dashboard:** see `biogenic-co2` in `src/components/Piece.astro`. The page goes in `src/pieces/`, its data in `public/data/`.
 
-Files in `public/` are published as they are, so visitors can download them. GitHub's limits: 1 GB for the whole site, 100 MB per file, 25 MB per file when uploading in the browser.
+Files in `public/` are published as they are, so visitors can download them. Links that start with `/`, such as `/data/x.csv`, get `/zibaldone` in front when the site is built. That goes for links in Markdown and HTML, not for addresses inside a script: write those relative to the page (`../../data/x.json`). GitHub's limits: 1 GB for the whole site, 100 MB per file, 25 MB per file when uploading in the browser.
 
 ## Run it on your computer
 
@@ -55,7 +57,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:4321. Drafts show here but are never published.
+Then open http://localhost:4321/zibaldone/. Drafts show here but are never published.
 
 ## Put it online
 

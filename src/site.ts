@@ -12,3 +12,5 @@ export const site = {
 export const langName: Record<string, string> = { en: 'English', sv: 'Svenska' };
 export const fmtDate = (d: Date, lang = 'en') =>
   d.toLocaleDateString(lang === 'sv' ? 'sv-SE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+// Address within the site: link('/blog/') gives '/zibaldone/blog/'
+export const link = (path: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + path;

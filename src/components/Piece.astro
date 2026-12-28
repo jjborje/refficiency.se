@@ -1,8 +1,9 @@
 ---
 import '../styles/piece.css';
+import { link } from '../site';
 import co2 from '../pieces/biogenic-co2.html?raw';
 const { id } = Astro.props;
-const dir = (d: string, ids: string[]) => Object.fromEntries(ids.map((i) => [i, `/data/${d}/${i}.json`]));
+const dir = (d: string, ids: string[]) => Object.fromEntries(ids.map((i) => [i, link(`/data/${d}/${i}.json`)]));
 const dash: Record<string, { html: string; data: Record<string, string> }> = {
   'biogenic-co2': { html: co2, data: dir('biogenic-co2', ['yearly', 'category', 'country', 'matrix', 'method', 'facilities', 'addons', 'benchmarks', 'assumptions']) },
 };
@@ -15,13 +16,13 @@ const frames: Record<string, string> = {
 ---
 {d && (
   <div class="wrap piece" data-datasets={JSON.stringify(d.data)}>
-    <script is:inline src="/js/d3.min.js"></script>
-    <script is:inline src="/js/dash.js"></script>
+    <script is:inline src={link('/js/d3.min.js')}></script>
+    <script is:inline src={link('/js/dash.js')}></script>
     <Fragment set:html={d.html} />
   </div>
 )}
 {frames[id] && (
-  <iframe id="piece-frame" src={`/pieces/${id}/index.html`} title={frames[id]}></iframe>
+  <iframe id="piece-frame" src={link(`/pieces/${id}/index.html`)} title={frames[id]}></iframe>
   <script is:inline>
     addEventListener('message', (e) => {
       const f = document.getElementById('piece-frame');

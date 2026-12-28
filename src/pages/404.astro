@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import { link } from '../site';
 ---
 <Base title="Page not found">
-  <div class="wrap"><div class="head"><h1>There’s no page here</h1><p>Try <a href="/insights/">Claude Insights</a> or the <a href="/blog/">blog</a>.</p></div></div>
+  <div class="wrap"><div class="head"><h1>There’s no page here</h1><p>Try <a href={link('/insights/')}>Claude Insights</a> or the <a href={link('/blog/')}>blog</a>.</p></div></div>
 </Base>

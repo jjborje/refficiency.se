@@ -2,12 +2,12 @@
 import '@fontsource-variable/familjen-grotesk';
 import '@fontsource-variable/source-serif-4';
 import '../styles/global.css';
-import { site } from '../site';
+import { link, site } from '../site';
 interface Props { title?: string; description?: string; lang?: string; field?: boolean; type?: string }
 const { title, description = site.description, lang = 'en', field = false, type = 'website' } = Astro.props;
 const path = Astro.url.pathname;
 const full = title ? `${title} | ${site.title}` : site.title;
-const nav = [['/insights/', site.insightsMenu], ['/blog/', 'Blog'], ['/about/', 'About']];
+const nav = [[link('/insights/'), site.insightsMenu], [link('/blog/'), 'Blog'], [link('/about/'), 'About']];
 ---
 <!doctype html>
 <html lang="en">
@@ -17,8 +17,8 @@ const nav = [['/insights/', site.insightsMenu], ['/blog/', 'Blog'], ['/about/', 
     <title>{full}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(path, Astro.site)} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title={site.title} href="/rss.xml" />
+    <link rel="icon" href={link('/favicon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={site.title} href={link('/rss.xml')} />
     <meta property="og:title" content={title ?? full} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={type} />
@@ -27,7 +27,7 @@ const nav = [['/insights/', site.insightsMenu], ['/blog/', 'Blog'], ['/about/', 
   <body>
     <header class:list={[{ 'on-field': field }]}>
       <div class="wrap bar">
-        <a href="/">{site.title}</a>
+        <a href={link('/')}>{site.title}</a>
         <nav aria-label="Main">
           {nav.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
         </nav>
@@ -37,7 +37,7 @@ const nav = [['/insights/', site.insightsMenu], ['/blog/', 'Blog'], ['/about/', 
     <footer>
       <div class="wrap">
         <span>{site.name}</span>
-        <span><a href={`mailto:${site.email}`}>Email</a><a href={site.github}>GitHub</a><a href="/rss.xml">RSS</a></span>
+        <span><a href={`mailto:${site.email}`}>Email</a><a href={site.github}>GitHub</a><a href={link('/rss.xml')}>RSS</a></span>
       </div>
     </footer>
   </body>
