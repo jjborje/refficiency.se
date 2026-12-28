@@ -78,3 +78,4 @@ Then open http://localhost:4321. Drafts show here but are never published.
 ## Data sources
 
 - Biogenic CO₂: EEA Industrial Reporting v16, doi:10.2909/657ac3cb-affa-4295-a4a9-27b4f539adab
+- Elområden SE1–SE4: ENTSO-E Transparency Platform (prices, load, generation, physical flows), JAO Nordic publication tool (SDAC flows), Riksbanken (EUR/SEK), Ei PM2026:01 (who receives congestion income)
