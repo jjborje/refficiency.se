@@ -7,11 +7,11 @@ lang: en
 
 ## What the explainer adds to the standard
 
-The E-ledger explainer is based on the E-liability proto-standard (v2, September 2025), the E-asset proto-standard (v1.2.5, June 2026) and Kaplan & Ramanna's papers on E-ledgers (2025, 2026). Where those documents are silent or general, the explainer fills the gaps as described below. It also offers two variants that deliberately depart from the standard.
+The E-ledger explainer is based on the E-liability proto-standard (v2.2.1, August 2025), the E-asset proto-standard (v1.2.5, June 2026) and Kaplan & Ramanna's papers on E-ledgers (2025, 2026). Where those documents are silent or general, the explainer fills the gaps as described below. It also offers two variants that deliberately depart from the standard.
 
 ### Additions and interpretations in the Standard version
 
-These follow the standard's logic but are not written out in it.
+These follow the standards' logic, but the two proto-standards do not write them out in full.
 
 #### GCE emissions column
 
@@ -19,11 +19,15 @@ The E-asset standard names only two subaccounts of geological carbon equity (GCE
 
 #### Netted amounts stay with the netting entity
 
-When Steel Co. sells its products, only the net E-liability (100 − 40 = 60 t) is transferred to Country X. The gross 40 t and the matching contra account stay on Steel Co.'s books. The standards do not spell out how netted amounts are treated when products are sold. We chose this so that a later reversal has a netting entry to undo.
+When Steel Co. sells its products, only the net E-liability (100 − 40 = 60 t) is transferred to Country X. The gross 40 t and the matching contra account stay on Steel Co.'s books. The proto-standards do not spell this out, but Kaplan and Ramanna do (2026, page 8): the net amount is assigned to products and passed on to customers, while the contra accounts preserve the gross amounts so that a netting can be reversed.
+
+A netted E-asset stays tied to that netting. It cannot be traded or used again (E-asset standard, pages 12 and 20), so the same removal is never counted twice.
 
 #### The leaked tonnes pass down the value chain (step 9)
 
-The E-asset standard says that if a netted E-asset is impaired, the netting is reversed and the E-liability reappears on the entity that did the netting. It does not say what happens next. We show Steel Co. allocating the 10 t to its next products and transferring them to Country X when it sells those products. This applies the E-liability standard's general rules on allocation to outputs and transfer on sale. Earlier sales are not restated.
+The E-asset standard says that if a netted E-asset is impaired, the entity that did the netting, not its customers, must reverse it (page 36). It must then either replace the lost coverage with new E-assets or carry the E-liability forward, to be allocated to future products (page 37).
+
+We show the second route. Steel Co. allocates the 10 t to its next products and transfers them to Country X when it sells those products, in line with principles 7 and 10 of the E-liability standard. Neither standard writes out a journal entry for this case, so we use the same one as for the sale in step 6. Earlier sales are not restated.
 
 #### Simplifications
 
@@ -51,7 +55,7 @@ The E-asset standard says that if a netted E-asset is impaired, the netting is r
 
 **What is lost**
 
-- Gross emissions and the removals used no longer show as balances; they can only be found in the transaction history.
+- Gross emissions and the removals used no longer show as balances; they can only be found in the transaction history. This departs from both standards: they say an E-ledger lets users determine the emissions netted out and any later impairments, and gives both gross and net positions (E-liability page 11, E-asset page 15).
 - A leak is no longer tied to a specific netting entry.
 - Year-by-year coverage, where netting can lapse for some storage years and not others, cannot be shown.
 
@@ -76,7 +80,8 @@ Net E-assets 10 = net E-liabilities 100 + GCE (−90)
 
 ## Sources and code
 
-- Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5376839), 2025, Table 1, and their 2026 paper.
-- E-liability proto-standard, version 2, SSRN, September 2025.
-- [E-asset proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6925499), version 1.2.5, June 2026. Journal entries on pages 26–28.
+- Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5376839), working paper, August 2025, Table 1.
+- Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://doi.org/10.1287/mnsc.2025.03520), Management Science, published online 18 August 2026. The peer-reviewed version, with new example figures in Table 1.
+- [E-liability proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5427956), version 2.2.1, 20 August 2025.
+- [E-asset proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6925499), version 1.2.5, 12 June 2026. Journal entries on pages 26–28.
 - Code, MIT licence: [jjborje/eledger-explainer](https://github.com/jjborje/eledger-explainer).
