@@ -2,7 +2,7 @@
 
 The site at https://refficiency.se/zibaldone/, built with [Astro](https://astro.build). Every push to `main` publishes it.
 
-The folder name is set in `astro.config.mjs`. `scripts/root.mjs` makes what lies outside it: https://refficiency.se/ and the first addresses, from before the move, forward to the new ones.
+The folder name is set in `astro.config.mjs`. The page at https://refficiency.se/ is `root/index.html`. `scripts/root.mjs` publishes it, and forwards the page addresses from before the move to `/zibaldone`.
 
 ## Write a blog post
 
@@ -35,6 +35,7 @@ Open the file on GitHub, click the pencil, edit and commit. To undo a change, op
 | --- | --- |
 | Name, email, intro, headings, menu | `src/site.ts` |
 | About page | `src/pages/about.astro` |
+| Front page of refficiency.se | `root/index.html` |
 | Text around an insight | `src/content/insights/` |
 | Blog posts | `src/content/blog/` |
 | Colours and type | `src/styles/global.css` |

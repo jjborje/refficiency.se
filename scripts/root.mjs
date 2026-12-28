@@ -1,5 +1,5 @@
 // Runs after "astro build". The site itself is in dist/zibaldone; this adds what lies outside it.
-import { copyFileSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { copyFileSync, cpSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import config, { base } from '../astro.config.mjs';
 
@@ -14,6 +14,9 @@ for (const file of readdirSync(home, { recursive: true }).filter((f) => f.endsWi
   if (after !== before) writeFileSync(join(home, file), after);
 }
 
+// The page at https://refficiency.se/
+cpSync('root', dist, { recursive: true });
+
 // GitHub Pages and search engines look for these at the top level only
 renameSync(join(home, 'robots.txt'), join(dist, 'robots.txt'));
 copyFileSync(join(home, '404.html'), join(dist, '404.html'));
@@ -22,7 +25,6 @@ copyFileSync(join(home, 'rss.xml'), join(dist, 'rss.xml'));
 
 // The addresses from before the move to /zibaldone (December 2026)
 const moved = {
-  '/': '/',
   '/about/': '/about/',
   '/blog/': '/blog/',
   '/blog/zibaldone/': '/blog/zibaldone/',
