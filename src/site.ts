@@ -1,6 +1,6 @@
 // Everything about you that appears on more than one page. Edit here.
 export const site = {
-  title: 'Zibaldone', // site name: top left, browser tabs, RSS
+  title: 'Zibaldone - by Johan Börje', // site name: top left, browser tabs, RSS
   insightsMenu: 'Claude Insights', // in the menu
   insightsHeading: 'Insights put together with Claude', // on the page
   name: 'Johan',
