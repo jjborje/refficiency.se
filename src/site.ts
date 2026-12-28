@@ -3,7 +3,7 @@ export const site = {
   title: 'Zibaldone - by Johan Börje', // site name: top left, browser tabs, RSS
   insightsMenu: 'Claude Insights', // in the menu
   insightsHeading: 'Insights put together with Claude', // on the page
-  name: 'Johan',
+  name: 'Johan B',
   intro: 'This site serves as a repository of links to some insights I have produced with Claude to make sense of data and information mostly related to climate and energy.',
   description: 'Insights produced with Claude to make sense of data and information mostly related to climate and energy.',
   email: 'johan.borje@refficiency.se',
