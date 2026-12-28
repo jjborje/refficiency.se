@@ -7,7 +7,7 @@ lang: en
 
 ## What the explainer adds to the standard
 
-The E-ledger explainer is based on the E-liability proto-standard (v2, September 2025), the E-asset proto-standard (v1.2.5, June 2026) and Kaplan & Ramanna's papers on E-ledgers (2025, 2026). Where those documents are silent or general, the explainer fills the gaps as described below. It also offers two variants that deliberately depart from the standard.
+The E-ledger explainer is based on the E-liability proto-standard (v2.2.1, August 2025), the E-asset proto-standard (v1.2.5, June 2026) and Kaplan & Ramanna's papers on E-ledgers (2025, 2026). Where those documents are silent or general, the explainer fills the gaps as described below. It also offers two variants that deliberately depart from the standard.
 
 ### Additions and interpretations in the Standard version
 
@@ -23,7 +23,9 @@ When Steel Co. sells its products, only the net E-liability (100 − 40 = 60 t) 
 
 #### The leaked tonnes pass down the value chain (step 9)
 
-The E-asset standard says that if a netted E-asset is impaired, the netting is reversed and the E-liability reappears on the entity that did the netting. It does not say what happens next. We show Steel Co. allocating the 10 t to its next products and transferring them to Country X when it sells those products. This applies the E-liability standard's general rules on allocation to outputs and transfer on sale. Earlier sales are not restated.
+The E-asset standard says that if a netted E-asset is impaired, the netting is reversed and the E-liability reappears on the entity that did the netting. It does not say what happens next. We show Steel Co. allocating the 10 t to its next products and transferring them to Country X when it sells those products. This applies the E-liability standard's general rules on allocation to outputs and transfer on sale (principles 7 and 10). Earlier sales are not restated.
+
+The E-liability standard has two rules for similar cases (page 30). Emissions from extraordinary events, such as a large accidental leak, must be fully allocated to the entity's outputs. Emissions found to be higher after a sale can be put in a “smoothing balance” and allocated to future outputs. Neither rule mentions reversed netting, so step 9 applies them by analogy.
 
 #### Simplifications
 
@@ -51,7 +53,7 @@ The E-asset standard says that if a netted E-asset is impaired, the netting is r
 
 **What is lost**
 
-- Gross emissions and the removals used no longer show as balances; they can only be found in the transaction history.
+- Gross emissions and the removals used no longer show as balances; they can only be found in the transaction history. This departs from the E-liability standard too: its definition of an E-ledger (page 11) says users can determine the emissions netted out with E-assets and any later impairments, and that the ledger gives both gross and net positions.
 - A leak is no longer tied to a specific netting entry.
 - Year-by-year coverage, where netting can lapse for some storage years and not others, cannot be shown.
 
@@ -77,6 +79,6 @@ Net E-assets 10 = net E-liabilities 100 + GCE (−90)
 ## Sources and code
 
 - Kaplan and Ramanna, [E-ledgers Carbon Accounting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5376839), 2025, Table 1, and their 2026 paper.
-- E-liability proto-standard, version 2, SSRN, September 2025.
+- [E-liability proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5427956), version 2.2.1, 20 August 2025.
 - [E-asset proto-standard](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6925499), version 1.2.5, June 2026. Journal entries on pages 26–28.
 - Code, MIT licence: [jjborje/eledger-explainer](https://github.com/jjborje/eledger-explainer).
