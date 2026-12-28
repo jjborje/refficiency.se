@@ -56,3 +56,7 @@ Svenska kraftnät’s congestion income, SEK million.
 ## Download
 
 Unrounded figures as CSV: [by month and zone](/data/sweden-bidding-zones-2026/zones.csv), [by month and border](/data/sweden-bidding-zones-2026/borders.csv) and [by day](/data/sweden-bidding-zones-2026/daily.csv). The chart and each map can be downloaded as PNG below them.
+
+## Code
+
+The Python scripts that download the data, calculate the figures and draw the maps are [on GitHub](https://github.com/jjborje/refficiency.se/tree/main/public/data/sweden-bidding-zones-2026/code), with instructions for running them.
